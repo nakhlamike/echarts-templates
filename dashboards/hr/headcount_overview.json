@@ -1,0 +1,19 @@
+{
+  "id": "hr_headcount_overview",
+  "name": "Headcount Overview Dashboard",
+  "category": "hr",
+  "description": "HR headcount tracking with new hires, attrition, open positions, department distribution, and hiring goals",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Total Headcount" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "New Hires" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "percent" }, "title": "Attrition Rate" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Open Positions" } },
+      { "templateId": "single_metric_trend", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "Headcount Trend" } },
+      { "templateId": "standard_donut", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "By Department" } },
+      { "templateId": "grouped_bar", "x": 0, "y": 6, "w": 6, "h": 4, "overrides": { "title": "Hires vs Departures" } },
+      { "templateId": "metric_with_progress", "x": 6, "y": 6, "w": 6, "h": 4, "overrides": { "title": "Hiring Goals" } }
+    ]
+  }
+}

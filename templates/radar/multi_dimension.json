@@ -1,0 +1,80 @@
+{
+  "id": "multi_dimension_radar",
+  "name": "Multi-Dimension Radar",
+  "description": "Radar chart with 5-8 indicator axes for visualizing multi-dimensional performance metrics, with filled area at 0.2 opacity for visual weight",
+  "category": "general",
+  "tags": ["radar", "multi-dimension", "performance", "profile", "spider"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Dimension/indicator names for each axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value for each dimension", "constraints": { "minCardinality": 5 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Maximum value for each axis (for scaling)", "constraints": { "minCardinality": 5 } }
+    ],
+    "minRows": 5,
+    "maxRows": 8
+  },
+  "layout": { "minWidth": 4, "minHeight": 4, "preferredWidth": 5, "preferredHeight": 5 },
+  "chartType": "radar",
+  "echartsOption": {
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true
+    },
+    "radar": {
+      "indicator": "{{RADAR_INDICATORS}}",
+      "shape": "polygon",
+      "radius": "70%",
+      "center": ["50%", "55%"],
+      "axisName": {
+        "color": "var(--muted-foreground)",
+        "fontSize": 11
+      },
+      "axisLine": {
+        "lineStyle": { "color": "var(--border)", "opacity": 0.5 }
+      },
+      "splitLine": {
+        "lineStyle": { "color": "var(--border)", "opacity": 0.3 }
+      },
+      "splitArea": {
+        "show": false
+      }
+    },
+    "series": [
+      {
+        "name": "{{SERIES_NAME}}",
+        "type": "radar",
+        "data": [
+          {
+            "name": "{{DATA_NAME}}",
+            "value": "{{RADAR_VALUES}}",
+            "symbol": "circle",
+            "symbolSize": 6,
+            "lineStyle": { "width": 2.5, "color": "var(--chart-1)" },
+            "itemStyle": { "color": "var(--chart-1)" },
+            "areaStyle": { "color": "var(--chart-1)", "opacity": 0.2 }
+          }
+        ]
+      }
+    ],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "radar",
+    "indicatorField": "{{CATEGORICAL_COL}}",
+    "valueField": "{{QUANTITATIVE_COL}}",
+    "maxField": "{{MAX_COL}}"
+  },
+  "formatting": { "valueFormat": "number", "decimalPlaces": 1 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 8, "requiresTemporalAxis": false, "minIndicators": 5, "maxIndicators": 8 }
+}

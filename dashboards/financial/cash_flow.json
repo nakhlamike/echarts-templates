@@ -1,0 +1,19 @@
+{
+  "id": "financial_cash_flow",
+  "name": "Cash Flow Dashboard",
+  "category": "financial",
+  "description": "Cash flow monitoring with inflows, outflows, net cash position, and payables/receivables",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Cash In" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Cash Out" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Net Cash" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Balance" } },
+      { "templateId": "cumulative_area", "x": 0, "y": 2, "w": 8, "h": 4 },
+      { "templateId": "stacked_bar", "x": 8, "y": 2, "w": 4, "h": 4 },
+      { "templateId": "top_performers_table", "x": 0, "y": 6, "w": 6, "h": 5 },
+      { "templateId": "horizontal_bar", "x": 6, "y": 6, "w": 6, "h": 5, "overrides": { "title": "Payables & Receivables" } }
+    ]
+  }
+}

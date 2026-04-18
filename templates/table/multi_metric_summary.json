@@ -1,0 +1,81 @@
+{
+  "id": "multi_metric_summary_table",
+  "name": "Multi-Metric Summary Table",
+  "description": "Summary table showing multiple metrics with their values, targets, attainment percentages, and color-coded status badges",
+  "category": "general",
+  "tags": ["table", "summary", "metrics", "targets", "KPI", "status"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "identifier", "description": "Metric name or KPI label", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Current metric value" },
+      { "role": "quantitative", "description": "Target or goal value" }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Attainment percentage (value / target)" },
+      { "role": "categorical", "description": "Status label (e.g., On Track, At Risk, Behind)", "constraints": { "dataTypes": ["string"] } }
+    ],
+    "minRows": 1,
+    "maxRows": 50
+  },
+  "layout": { "minWidth": 4, "minHeight": 4, "preferredWidth": 6, "preferredHeight": 5 },
+  "chartType": "table",
+  "echartsOption": {
+    "_componentType": "data_table",
+    "columns": [
+      { "key": "{{IDENTIFIER_COL}}", "label": "Metric", "width": "auto", "align": "left" },
+      { "key": "{{VALUE_COL}}", "label": "Value", "width": 120, "align": "right", "format": "{{VALUE_FORMAT}}" },
+      { "key": "{{TARGET_COL}}", "label": "Target", "width": 120, "align": "right", "format": "{{VALUE_FORMAT}}" },
+      { "key": "attainment", "label": "Attainment", "width": 110, "align": "right", "type": "progress_bar", "format": "percent" },
+      { "key": "status", "label": "Status", "width": 100, "align": "center", "type": "status_badge" }
+    ],
+    "style": {
+      "headerBg": "var(--muted)",
+      "headerColor": "var(--muted-foreground)",
+      "headerFontSize": 12,
+      "rowBg": "var(--card)",
+      "rowAltBg": "var(--muted)",
+      "rowColor": "var(--foreground)",
+      "rowFontSize": 13,
+      "borderColor": "var(--border)",
+      "hoverBg": "var(--accent)",
+      "positiveColor": "var(--chart-positive)",
+      "negativeColor": "var(--chart-negative)",
+      "warningColor": "var(--chart-warning)"
+    },
+    "conditionalFormatting": {
+      "statusBadge": {
+        "column": "status",
+        "rules": [
+          { "match": "on_track", "label": "On Track", "color": "var(--chart-positive)", "icon": "check_circle" },
+          { "match": "at_risk", "label": "At Risk", "color": "var(--chart-warning)", "icon": "warning" },
+          { "match": "behind", "label": "Behind", "color": "var(--chart-negative)", "icon": "error" }
+        ]
+      },
+      "progressBar": {
+        "column": "attainment",
+        "thresholds": [
+          { "min": 0, "max": 0.7, "color": "var(--chart-negative)" },
+          { "min": 0.7, "max": 0.9, "color": "var(--chart-warning)" },
+          { "min": 0.9, "max": 1.5, "color": "var(--chart-positive)" }
+        ],
+        "maxWidth": "80%"
+      }
+    },
+    "pagination": { "pageSize": 15, "showPageInfo": true }
+  },
+  "dataMapping": {
+    "type": "summary",
+    "xField": "{{IDENTIFIER_COL}}",
+    "yField": "{{VALUE_COL}}",
+    "targetField": "{{TARGET_COL}}",
+    "computedFields": {
+      "attainment": "{{VALUE_COL}} / {{TARGET_COL}}",
+      "status": "CASE WHEN {{VALUE_COL}} >= {{TARGET_COL}} * 0.9 THEN 'on_track' WHEN {{VALUE_COL}} >= {{TARGET_COL}} * 0.7 THEN 'at_risk' ELSE 'behind' END"
+    },
+    "sortBy": "original"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000, "percentDecimalPlaces": 0 },
+  "sqlTemplate": "SELECT {{IDENTIFIER_COL}}, {{VALUE_COL}}, {{TARGET_COL}}, ROUND({{VALUE_COL}} * 100.0 / NULLIF({{TARGET_COL}}, 0), 0) AS attainment, CASE WHEN {{VALUE_COL}} >= {{TARGET_COL}} * 0.9 THEN 'on_track' WHEN {{VALUE_COL}} >= {{TARGET_COL}} * 0.7 THEN 'at_risk' ELSE 'behind' END AS status FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 50 }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "marketing_channel_attribution",
+  "name": "Channel Attribution Dashboard",
+  "category": "marketing",
+  "description": "Marketing channel attribution with conversion tracking, revenue attribution, ROAS, and period comparisons",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Total Conversions" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Revenue" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "title": "ROAS" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "CPA" } },
+      { "templateId": "stacked_bar", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "Conversions by Channel" } },
+      { "templateId": "standard_donut", "x": 8, "y": 2, "w": 4, "h": 4 },
+      { "templateId": "period_comparison_table", "x": 0, "y": 6, "w": 12, "h": 5 }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "competitor_comparison_radar",
+  "name": "Competitor Comparison Radar",
+  "description": "Radar chart with two overlapping shapes comparing two entities across multiple performance dimensions, using different colors and filled areas for visual distinction",
+  "category": "general",
+  "tags": ["radar", "comparison", "competitor", "benchmark", "overlay"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Dimension/indicator names for each axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric values for entity A", "constraints": { "minCardinality": 5 } },
+      { "role": "quantitative", "description": "Numeric values for entity B", "constraints": { "minCardinality": 5 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Maximum value for each axis (for scaling)", "constraints": { "minCardinality": 5 } }
+    ],
+    "minRows": 5,
+    "maxRows": 8
+  },
+  "layout": { "minWidth": 4, "minHeight": 4, "preferredWidth": 5, "preferredHeight": 5 },
+  "chartType": "radar",
+  "echartsOption": {
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true
+    },
+    "legend": {
+      "bottom": 0,
+      "left": "center",
+      "textStyle": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "itemWidth": 16,
+      "itemHeight": 10,
+      "itemGap": 16
+    },
+    "radar": {
+      "indicator": "{{RADAR_INDICATORS}}",
+      "shape": "polygon",
+      "radius": "65%",
+      "center": ["50%", "50%"],
+      "axisName": {
+        "color": "var(--muted-foreground)",
+        "fontSize": 11
+      },
+      "axisLine": {
+        "lineStyle": { "color": "var(--border)", "opacity": 0.5 }
+      },
+      "splitLine": {
+        "lineStyle": { "color": "var(--border)", "opacity": 0.3 }
+      },
+      "splitArea": {
+        "show": false
+      }
+    },
+    "series": [
+      {
+        "name": "Comparison",
+        "type": "radar",
+        "data": [
+          {
+            "name": "{{ENTITY_A_NAME}}",
+            "value": "{{ENTITY_A_VALUES}}",
+            "symbol": "circle",
+            "symbolSize": 6,
+            "lineStyle": { "width": 2.5, "color": "var(--chart-1)" },
+            "itemStyle": { "color": "var(--chart-1)" },
+            "areaStyle": { "color": "var(--chart-1)", "opacity": 0.2 }
+          },
+          {
+            "name": "{{ENTITY_B_NAME}}",
+            "value": "{{ENTITY_B_VALUES}}",
+            "symbol": "circle",
+            "symbolSize": 6,
+            "lineStyle": { "width": 2.5, "color": "var(--chart-2)" },
+            "itemStyle": { "color": "var(--chart-2)" },
+            "areaStyle": { "color": "var(--chart-2)", "opacity": 0.2 }
+          }
+        ]
+      }
+    ],
+    "color": ["var(--chart-1)", "var(--chart-2)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "radarComparison",
+    "indicatorField": "{{CATEGORICAL_COL}}",
+    "entityAField": "{{QUANTITATIVE_COL_1}}",
+    "entityBField": "{{QUANTITATIVE_COL_2}}",
+    "maxField": "{{MAX_COL}}"
+  },
+  "formatting": { "valueFormat": "number", "decimalPlaces": 1 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL_1}}, {{QUANTITATIVE_COL_2}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 8, "requiresTemporalAxis": false, "minIndicators": 5, "maxIndicators": 8, "minSeries": 2, "maxSeries": 2 }
+}

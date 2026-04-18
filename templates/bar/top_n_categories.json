@@ -1,0 +1,80 @@
+{
+  "id": "top_n_categories",
+  "name": "Top N Categories",
+  "description": "Vertical bar chart showing top categories sorted by value descending, with an optional 'Other' bucket for remaining items",
+  "category": "general",
+  "tags": ["ranking", "top-n", "categories", "comparison", "bar"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category names for x-axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value for bar height", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 2,
+    "maxRows": 1000
+  },
+  "layout": { "minWidth": 4, "minHeight": 3, "preferredWidth": 6, "preferredHeight": 4 },
+  "chartType": "bar",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "15%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "rotate": 30, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [{
+      "type": "bar",
+      "data": "{{Y_DATA}}",
+      "barMaxWidth": 48,
+      "itemStyle": {
+        "borderRadius": [4, 4, 0, 0],
+        "color": {
+          "type": "linear",
+          "x": 0, "y": 0, "x2": 0, "y2": 1,
+          "colorStops": [
+            { "offset": 0, "color": "var(--chart-1)" },
+            { "offset": 1, "color": "var(--chart-2)" }
+          ]
+        }
+      },
+      "emphasis": {
+        "itemStyle": { "opacity": 0.85 }
+      }
+    }],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "topN",
+    "xField": "{{CATEGORICAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "limit": 10,
+    "sortBy": "value_desc",
+    "otherBucket": true
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{QUANTITATIVE_COL}} DESC LIMIT 10",
+  "validation": { "maxDataPoints": 1000, "requiresTemporalAxis": false }
+}

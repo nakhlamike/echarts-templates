@@ -1,0 +1,100 @@
+{
+  "id": "revenue_waterfall",
+  "name": "Revenue Waterfall",
+  "description": "Waterfall chart showing sequential positive and negative contributions to a total, using stacked bar technique with a transparent base and colored value bars for increases (green), decreases (red), and totals (blue)",
+  "category": "financial",
+  "tags": ["waterfall", "revenue", "contribution", "breakdown", "financial"],
+  "industries": ["finance", "saas", "retail", "consulting"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Step or category labels (e.g. 'Base Revenue', 'New Sales', 'Churn')", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value for each step (positive for gains, negative for losses)", "constraints": { "minCardinality": 3 } }
+    ],
+    "optionalColumns": [
+      { "role": "categorical", "description": "Step type indicator: 'increase', 'decrease', or 'total'", "constraints": { "dataTypes": ["string"] } }
+    ],
+    "minRows": 3,
+    "maxRows": 20
+  },
+  "layout": { "minWidth": 6, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "waterfall",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "15%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "formatter": "{{WATERFALL_TOOLTIP_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "rotate": 30, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "Base",
+        "type": "bar",
+        "stack": "waterfall",
+        "data": "{{BASE_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": {
+          "borderColor": "transparent",
+          "color": "transparent"
+        },
+        "emphasis": { "itemStyle": { "borderColor": "transparent", "color": "transparent" } },
+        "tooltip": { "show": false }
+      },
+      {
+        "name": "Value",
+        "type": "bar",
+        "stack": "waterfall",
+        "data": "{{VALUE_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": {
+          "borderRadius": [4, 4, 0, 0]
+        },
+        "label": {
+          "show": true,
+          "position": "top",
+          "fontSize": 11,
+          "color": "var(--muted-foreground)",
+          "formatter": "{{VALUE_LABEL_FORMATTER}}"
+        },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      }
+    ],
+    "color": ["transparent", "var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "waterfall",
+    "categoryField": "{{CATEGORICAL_COL}}",
+    "valueField": "{{QUANTITATIVE_COL}}",
+    "typeField": "{{TYPE_COL}}",
+    "colors": {
+      "increase": "#22c55e",
+      "decrease": "#ef4444",
+      "total": "var(--chart-1)"
+    }
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 20, "requiresTemporalAxis": false }
+}

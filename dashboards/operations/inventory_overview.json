@@ -1,0 +1,19 @@
+{
+  "id": "operations_inventory_overview",
+  "name": "Inventory Overview Dashboard",
+  "category": "operations",
+  "description": "Inventory management with SKU counts, inventory value, turnover rates, stockout tracking, and category breakdown",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Total SKUs" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Inventory Value" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Turnover Rate" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "percent" }, "title": "Stockout Rate" } },
+      { "templateId": "horizontal_bar", "x": 0, "y": 2, "w": 6, "h": 4, "overrides": { "title": "Top Items" } },
+      { "templateId": "standard_donut", "x": 6, "y": 2, "w": 6, "h": 4, "overrides": { "title": "By Category" } },
+      { "templateId": "single_metric_trend", "x": 0, "y": 6, "w": 8, "h": 4, "overrides": { "title": "Inventory Value Trend" } },
+      { "templateId": "target_attainment_gauge", "x": 8, "y": 6, "w": 4, "h": 4 }
+    ]
+  }
+}

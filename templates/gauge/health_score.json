@@ -1,0 +1,139 @@
+{
+  "id": "health_score_gauge",
+  "name": "Health Score Gauge",
+  "description": "A clean, minimal gauge for displaying a health score from 0-100 with gradient coloring and a prominent center number.",
+  "category": "general",
+  "tags": ["gauge", "health", "score", "kpi", "status", "minimal"],
+  "industries": ["general", "it", "operations", "healthcare", "finance"],
+  "chartType": "gauge",
+  "dataShape": {
+    "requiredColumns": [
+      {
+        "role": "value",
+        "type": "number",
+        "description": "Health score value between 0 and 100"
+      }
+    ],
+    "optionalColumns": [
+      {
+        "name": "label",
+        "type": "string",
+        "description": "Label for the metric being scored"
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "description": "Status text such as 'Healthy', 'Warning', 'Critical'"
+      }
+    ]
+  },
+  "layout": {
+    "preferredWidth": 3,
+    "preferredHeight": 3,
+    "minWidth": 2,
+    "minHeight": 2
+  },
+  "echartsOption": {
+    "series": [
+      {
+        "type": "gauge",
+        "startAngle": 225,
+        "endAngle": -45,
+        "center": ["50%", "55%"],
+        "radius": "85%",
+        "min": 0,
+        "max": 100,
+        "splitNumber": 10,
+        "axisLine": {
+          "lineStyle": {
+            "width": 14,
+            "color": [
+              [0.2, "var(--gauge-critical-color, #ee6666)"],
+              [0.4, "var(--gauge-danger-color, #f09c67)"],
+              [0.6, "var(--gauge-warning-color, #fac858)"],
+              [0.8, "var(--gauge-good-color, #a8d86e)"],
+              [1, "var(--gauge-success-color, #91cc75)"]
+            ]
+          }
+        },
+        "pointer": {
+          "show": false
+        },
+        "progress": {
+          "show": true,
+          "roundCap": true,
+          "width": 14
+        },
+        "axisTick": {
+          "show": false
+        },
+        "splitLine": {
+          "show": false
+        },
+        "axisLabel": {
+          "show": false
+        },
+        "title": {
+          "show": true,
+          "offsetCenter": [0, "65%"],
+          "fontSize": 14,
+          "color": "var(--gauge-title-color, #999)",
+          "fontWeight": "normal"
+        },
+        "detail": {
+          "fontSize": 42,
+          "fontWeight": "bold",
+          "offsetCenter": [0, "20%"],
+          "valueAnimation": true,
+          "formatter": "{value}",
+          "color": "var(--gauge-value-color, #333)"
+        },
+        "itemStyle": {
+          "color": {
+            "type": "linear",
+            "x": 0,
+            "y": 0,
+            "x2": 1,
+            "y2": 0,
+            "colorStops": [
+              { "offset": 0, "color": "var(--gauge-gradient-start, #ee6666)" },
+              { "offset": 0.5, "color": "var(--gauge-gradient-mid, #fac858)" },
+              { "offset": 1, "color": "var(--gauge-gradient-end, #91cc75)" }
+            ]
+          }
+        },
+        "data": [
+          {
+            "value": 0,
+            "name": "Health Score"
+          }
+        ]
+      }
+    ]
+  },
+  "dataMapping": {
+    "type": "single",
+    "valueField": "value",
+    "labelField": "label",
+    "statusField": "status",
+    "colorZones": [
+      { "min": 0, "max": 20, "label": "Critical" },
+      { "min": 20, "max": 40, "label": "Poor" },
+      { "min": 40, "max": 60, "label": "Fair" },
+      { "min": 60, "max": 80, "label": "Good" },
+      { "min": 80, "max": 100, "label": "Excellent" }
+    ]
+  },
+  "formatting": {
+    "valueFormat": "number",
+    "showValue": true,
+    "showLabel": true,
+    "showStatus": true
+  },
+  "validation": {
+    "minValue": 0,
+    "maxValue": 100,
+    "requirePositiveValues": true,
+    "singleValueOnly": true
+  }
+}

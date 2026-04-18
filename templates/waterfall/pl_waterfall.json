@@ -1,0 +1,101 @@
+{
+  "id": "pl_waterfall",
+  "name": "P&L Waterfall",
+  "description": "Profit & Loss waterfall chart showing the flow from Revenue through COGS, Gross Profit, Operating Expenses, EBITDA to Net Income, using stacked bar technique with green for positive contributions, red for costs, and blue for subtotals",
+  "category": "financial",
+  "tags": ["waterfall", "p&l", "profit-loss", "income-statement", "financial"],
+  "industries": ["finance", "accounting", "consulting"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "P&L line item labels (e.g. 'Revenue', 'COGS', 'Gross Profit', 'OpEx', 'EBITDA', 'Net Income')", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value for each line item (positive for revenue/profit, negative for costs)", "constraints": { "minCardinality": 4 } }
+    ],
+    "optionalColumns": [
+      { "role": "categorical", "description": "Line type: 'revenue', 'cost', or 'subtotal'", "constraints": { "dataTypes": ["string"] } }
+    ],
+    "minRows": 4,
+    "maxRows": 20
+  },
+  "layout": { "minWidth": 8, "minHeight": 3, "preferredWidth": 10, "preferredHeight": 4 },
+  "chartType": "waterfall",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "15%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "formatter": "{{WATERFALL_TOOLTIP_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": ["Revenue", "COGS", "Gross Profit", "OpEx", "EBITDA", "Tax & Interest", "Net Income"],
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "rotate": 30, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "Base",
+        "type": "bar",
+        "stack": "waterfall",
+        "data": "{{BASE_DATA}}",
+        "barMaxWidth": 52,
+        "itemStyle": {
+          "borderColor": "transparent",
+          "color": "transparent"
+        },
+        "emphasis": { "itemStyle": { "borderColor": "transparent", "color": "transparent" } },
+        "tooltip": { "show": false }
+      },
+      {
+        "name": "Value",
+        "type": "bar",
+        "stack": "waterfall",
+        "data": "{{VALUE_DATA}}",
+        "barMaxWidth": 52,
+        "itemStyle": {
+          "borderRadius": [4, 4, 0, 0]
+        },
+        "label": {
+          "show": true,
+          "position": "top",
+          "fontSize": 11,
+          "color": "var(--muted-foreground)",
+          "formatter": "{{VALUE_LABEL_FORMATTER}}"
+        },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      }
+    ],
+    "color": ["transparent", "var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "waterfall",
+    "categoryField": "{{CATEGORICAL_COL}}",
+    "valueField": "{{QUANTITATIVE_COL}}",
+    "typeField": "{{TYPE_COL}}",
+    "colors": {
+      "increase": "#22c55e",
+      "decrease": "#ef4444",
+      "total": "var(--chart-1)"
+    },
+    "expectedLabels": ["Revenue", "COGS", "Gross Profit", "OpEx", "EBITDA", "Tax & Interest", "Net Income"]
+  },
+  "formatting": { "valueFormat": "currency", "decimalPlaces": 0, "compactThreshold": 10000, "currencySymbol": "$" },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 20, "requiresTemporalAxis": false, "minSteps": 4 }
+}

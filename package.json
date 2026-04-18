@@ -1,0 +1,47 @@
+{
+  "name": "@workbuddy/echarts-templates",
+  "version": "1.0.0",
+  "description": "Curated ECharts chart template library for deterministic dashboard rendering",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./templates/*": "./templates/*",
+    "./dashboards/*": "./dashboards/*",
+    "./metrics/*": "./metrics/*",
+    "./schema": {
+      "types": "./dist/schema.d.ts",
+      "import": "./dist/schema.js"
+    }
+  },
+  "files": [
+    "dist",
+    "templates",
+    "dashboards",
+    "metrics",
+    "schema.ts"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "validate": "node --loader ts-node/esm scripts/validate.ts",
+    "catalog": "node --loader ts-node/esm scripts/catalog.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "echarts",
+    "charts",
+    "dashboard",
+    "templates",
+    "visualization",
+    "kpi"
+  ]
+}

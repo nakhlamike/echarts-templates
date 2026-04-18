@@ -1,0 +1,147 @@
+{
+  "id": "target_attainment_gauge",
+  "name": "Target Attainment Gauge",
+  "description": "A full-circle gauge for tracking target attainment from 0-150%, with red, yellow, and green color zones and a progress bar style indicator.",
+  "category": "general",
+  "tags": ["gauge", "target", "attainment", "kpi", "progress", "goal-tracking"],
+  "industries": ["sales", "finance", "operations", "hr", "general"],
+  "chartType": "gauge",
+  "dataShape": {
+    "requiredColumns": [
+      {
+        "role": "value",
+        "type": "number",
+        "description": "Attainment percentage value (0-150)"
+      }
+    ],
+    "optionalColumns": [
+      {
+        "name": "label",
+        "type": "string",
+        "description": "Metric label displayed below the value"
+      },
+      {
+        "name": "target",
+        "type": "number",
+        "description": "Target value (defaults to 100%)"
+      }
+    ]
+  },
+  "layout": {
+    "preferredWidth": 3,
+    "preferredHeight": 3,
+    "minWidth": 2,
+    "minHeight": 2
+  },
+  "echartsOption": {
+    "series": [
+      {
+        "type": "gauge",
+        "startAngle": 225,
+        "endAngle": -45,
+        "center": ["50%", "55%"],
+        "radius": "85%",
+        "min": 0,
+        "max": 150,
+        "splitNumber": 6,
+        "axisLine": {
+          "lineStyle": {
+            "width": 18,
+            "color": [
+              [0.333, "var(--gauge-danger-color, #ee6666)"],
+              [0.533, "var(--gauge-warning-color, #fac858)"],
+              [1, "var(--gauge-success-color, #91cc75)"]
+            ]
+          }
+        },
+        "progress": {
+          "show": true,
+          "width": 18,
+          "itemStyle": {
+            "color": "var(--gauge-progress-color, #5470c6)"
+          }
+        },
+        "pointer": {
+          "show": true,
+          "length": "60%",
+          "width": 6,
+          "itemStyle": {
+            "color": "var(--gauge-pointer-color, #464646)"
+          }
+        },
+        "axisTick": {
+          "length": 6,
+          "lineStyle": {
+            "color": "auto",
+            "width": 1
+          }
+        },
+        "splitLine": {
+          "length": 14,
+          "lineStyle": {
+            "color": "auto",
+            "width": 2
+          }
+        },
+        "axisLabel": {
+          "color": "var(--gauge-label-color, #666)",
+          "fontSize": 11,
+          "distance": 20,
+          "formatter": "{value}%"
+        },
+        "anchor": {
+          "show": true,
+          "showAbove": true,
+          "size": 16,
+          "itemStyle": {
+            "borderWidth": 4,
+            "borderColor": "var(--gauge-anchor-border-color, #5470c6)",
+            "color": "var(--gauge-anchor-color, #fff)"
+          }
+        },
+        "title": {
+          "show": true,
+          "offsetCenter": [0, "70%"],
+          "fontSize": 14,
+          "color": "var(--gauge-title-color, #999)"
+        },
+        "detail": {
+          "fontSize": 36,
+          "fontWeight": "bold",
+          "offsetCenter": [0, "40%"],
+          "valueAnimation": true,
+          "formatter": "{value}%",
+          "color": "var(--gauge-value-color, #333)"
+        },
+        "data": [
+          {
+            "value": 0,
+            "name": "Attainment"
+          }
+        ]
+      }
+    ]
+  },
+  "dataMapping": {
+    "type": "single",
+    "valueField": "value",
+    "labelField": "label",
+    "colorZones": [
+      { "min": 0, "max": 50, "color": "var(--gauge-danger-color, #ee6666)", "label": "Below Target" },
+      { "min": 50, "max": 80, "color": "var(--gauge-warning-color, #fac858)", "label": "Approaching" },
+      { "min": 80, "max": 150, "color": "var(--gauge-success-color, #91cc75)", "label": "On Target" }
+    ]
+  },
+  "formatting": {
+    "valueFormat": "percent",
+    "percentageDecimals": 1,
+    "showValue": true,
+    "showLabel": true
+  },
+  "validation": {
+    "minValue": 0,
+    "maxValue": 150,
+    "requirePositiveValues": true,
+    "singleValueOnly": true
+  }
+}

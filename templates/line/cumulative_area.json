@@ -1,0 +1,83 @@
+{
+  "id": "cumulative_area",
+  "name": "Cumulative Area",
+  "description": "Area chart for cumulative metrics with a gradient fill from the line color fading to transparent",
+  "category": "general",
+  "tags": ["cumulative", "area", "time-series", "running-total", "gradient"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "temporal", "description": "Date/time column for x-axis", "constraints": { "dataTypes": ["date", "datetime", "string"] } },
+      { "role": "quantitative", "description": "Cumulative numeric value to plot", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 2,
+    "maxRows": 365
+  },
+  "layout": { "minWidth": 4, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "line",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "12%", "top": "15%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "boundaryGap": false,
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": "auto", "rotate": 0, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [{
+      "type": "line",
+      "data": "{{Y_DATA}}",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "showSymbol": false,
+      "lineStyle": { "width": 2.5 },
+      "itemStyle": { "color": "var(--chart-1)" },
+      "areaStyle": {
+        "color": {
+          "type": "linear",
+          "x": 0,
+          "y": 0,
+          "x2": 0,
+          "y2": 1,
+          "colorStops": [
+            { "offset": 0, "color": "var(--chart-1-alpha-40)" },
+            { "offset": 1, "color": "var(--chart-1-alpha-0)" }
+          ]
+        }
+      }
+    }],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "timeseries",
+    "xField": "{{TEMPORAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "cumulative": true,
+    "sortBy": "natural_order"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{TEMPORAL_COL}}, SUM({{QUANTITATIVE_COL}}) OVER (ORDER BY {{TEMPORAL_COL}}) AS cumulative_{{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{TEMPORAL_COL}}",
+  "validation": { "maxDataPoints": 365, "requiresTemporalAxis": true }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "metric_with_progress",
+  "name": "Metric with Progress Ring",
+  "description": "Displays a metric value with a circular progress ring showing percentage toward a target goal",
+  "category": "general",
+  "tags": ["kpi", "metric", "gauge", "progress", "target", "goal"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Current metric value", "constraints": { "minCardinality": 1, "maxCardinality": 1 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Target or goal value" },
+      { "role": "temporal", "description": "Time period label" }
+    ],
+    "minRows": 1,
+    "maxRows": 1
+  },
+  "layout": { "minWidth": 2, "minHeight": 3, "preferredWidth": 3, "preferredHeight": 3 },
+  "chartType": "metric",
+  "echartsOption": {
+    "_componentType": "metric_card_with_gauge",
+    "value": "{{CURRENT_VALUE}}",
+    "target": "{{TARGET_VALUE}}",
+    "label": "{{METRIC_LABEL}}",
+    "percentage": "{{PROGRESS_PERCENTAGE}}",
+    "style": {
+      "valueColor": "var(--foreground)",
+      "valueFontSize": 28,
+      "labelColor": "var(--muted-foreground)",
+      "labelFontSize": 13,
+      "backgroundColor": "var(--card)",
+      "borderColor": "var(--border)",
+      "borderRadius": 8,
+      "padding": 16
+    },
+    "gauge": {
+      "series": [
+        {
+          "type": "gauge",
+          "startAngle": 225,
+          "endAngle": -45,
+          "min": 0,
+          "max": 100,
+          "pointer": { "show": false },
+          "axisLine": {
+            "lineStyle": {
+              "width": 12,
+              "color": [
+                ["{{PROGRESS_RATIO}}", "var(--chart-1)"],
+                [1, "var(--muted)"]
+              ]
+            },
+            "roundCap": true
+          },
+          "axisTick": { "show": false },
+          "splitLine": { "show": false },
+          "axisLabel": { "show": false },
+          "title": { "show": false },
+          "detail": {
+            "show": true,
+            "offsetCenter": [0, 0],
+            "fontSize": 20,
+            "fontWeight": "bold",
+            "color": "var(--foreground)",
+            "formatter": "{{PROGRESS_PERCENTAGE}}%"
+          },
+          "data": [{ "value": "{{PROGRESS_PERCENTAGE}}" }]
+        }
+      ],
+      "tooltip": { "show": false },
+      "animation": true
+    }
+  },
+  "dataMapping": {
+    "type": "aggregate",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "targetField": "{{TARGET_COL}}",
+    "aggregation": "sum"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000, "percentageDecimalPlaces": 0 },
+  "validation": { "maxDataPoints": 1 }
+}

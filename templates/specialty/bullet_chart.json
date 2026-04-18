@@ -1,0 +1,123 @@
+{
+  "id": "bullet_chart",
+  "name": "Bullet Chart",
+  "description": "Horizontal bullet chart showing actual value against a target with qualitative performance ranges (poor, satisfactory, good), implemented as layered horizontal bars with a markLine for the target",
+  "category": "general",
+  "tags": ["bullet", "actual-vs-target", "performance", "gauge", "kpi"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Metric or KPI label", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Actual value achieved", "constraints": { "minCardinality": 1 } },
+      { "role": "quantitative", "description": "Target value", "constraints": { "minCardinality": 1 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Poor range upper bound" },
+      { "role": "quantitative", "description": "Satisfactory range upper bound" },
+      { "role": "quantitative", "description": "Good range upper bound (max)" }
+    ],
+    "minRows": 1,
+    "maxRows": 10
+  },
+  "layout": { "minWidth": 4, "minHeight": 2, "preferredWidth": 6, "preferredHeight": 2 },
+  "chartType": "bullet",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "8%", "bottom": "10%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "formatter": "{{BULLET_TOOLTIP_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "category",
+      "data": "{{Y_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 12, "color": "var(--muted-foreground)", "fontWeight": "bold" },
+      "splitLine": { "show": false }
+    },
+    "series": [
+      {
+        "name": "Good",
+        "type": "bar",
+        "data": "{{RANGE_GOOD_DATA}}",
+        "barWidth": "60%",
+        "barGap": "-100%",
+        "itemStyle": { "color": "var(--border)", "opacity": 0.25, "borderRadius": [0, 4, 4, 0] },
+        "z": 1
+      },
+      {
+        "name": "Satisfactory",
+        "type": "bar",
+        "data": "{{RANGE_SATISFACTORY_DATA}}",
+        "barWidth": "60%",
+        "barGap": "-100%",
+        "itemStyle": { "color": "var(--border)", "opacity": 0.45 },
+        "z": 2
+      },
+      {
+        "name": "Poor",
+        "type": "bar",
+        "data": "{{RANGE_POOR_DATA}}",
+        "barWidth": "60%",
+        "barGap": "-100%",
+        "itemStyle": { "color": "var(--border)", "opacity": 0.65 },
+        "z": 3
+      },
+      {
+        "name": "Actual",
+        "type": "bar",
+        "data": "{{ACTUAL_DATA}}",
+        "barWidth": "25%",
+        "barGap": "-100%",
+        "itemStyle": { "color": "var(--chart-1)", "borderRadius": [0, 4, 4, 0] },
+        "z": 4
+      },
+      {
+        "name": "Target",
+        "type": "bar",
+        "data": [0],
+        "barWidth": "25%",
+        "barGap": "-100%",
+        "itemStyle": { "color": "transparent" },
+        "markLine": {
+          "symbol": "none",
+          "data": "{{TARGET_MARKLINE_DATA}}",
+          "lineStyle": { "color": "var(--muted-foreground)", "width": 2.5, "type": "solid" },
+          "label": { "show": true, "position": "end", "fontSize": 11, "color": "var(--muted-foreground)" }
+        },
+        "z": 5
+      }
+    ],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "bullet",
+    "labelField": "{{CATEGORICAL_COL}}",
+    "actualField": "{{ACTUAL_COL}}",
+    "targetField": "{{TARGET_COL}}",
+    "rangeFields": {
+      "poor": "{{POOR_COL}}",
+      "satisfactory": "{{SATISFACTORY_COL}}",
+      "good": "{{GOOD_COL}}"
+    }
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{ACTUAL_COL}}, {{TARGET_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 10, "requiresTemporalAxis": false }
+}

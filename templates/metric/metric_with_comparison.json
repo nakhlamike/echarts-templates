@@ -1,0 +1,60 @@
+{
+  "id": "metric_with_comparison",
+  "name": "Metric with Comparison",
+  "description": "Shows current value vs prior period value side by side with absolute and percentage change indicators",
+  "category": "general",
+  "tags": ["kpi", "metric", "comparison", "period-over-period", "change"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Current period metric value", "constraints": { "minCardinality": 1, "maxCardinality": 1 } },
+      { "role": "quantitative", "description": "Previous period metric value", "constraints": { "minCardinality": 1, "maxCardinality": 1 } }
+    ],
+    "optionalColumns": [
+      { "role": "temporal", "description": "Current period label" },
+      { "role": "temporal", "description": "Previous period label" }
+    ],
+    "minRows": 1,
+    "maxRows": 1
+  },
+  "layout": { "minWidth": 2, "minHeight": 2, "preferredWidth": 3, "preferredHeight": 2 },
+  "chartType": "metric",
+  "echartsOption": {
+    "_componentType": "metric_card_comparison",
+    "currentValue": "{{CURRENT_VALUE}}",
+    "previousValue": "{{PREVIOUS_VALUE}}",
+    "label": "{{METRIC_LABEL}}",
+    "currentPeriodLabel": "{{CURRENT_PERIOD_LABEL}}",
+    "previousPeriodLabel": "{{PREVIOUS_PERIOD_LABEL}}",
+    "change": {
+      "absolute": "{{ABSOLUTE_CHANGE}}",
+      "percentage": "{{PERCENTAGE_CHANGE}}",
+      "direction": "{{CHANGE_DIRECTION}}",
+      "isPositiveGood": true
+    },
+    "style": {
+      "currentValueColor": "var(--foreground)",
+      "currentValueFontSize": 32,
+      "previousValueColor": "var(--muted-foreground)",
+      "previousValueFontSize": 20,
+      "labelColor": "var(--muted-foreground)",
+      "labelFontSize": 13,
+      "improvedColor": "var(--chart-positive)",
+      "declinedColor": "var(--chart-negative)",
+      "changeFontSize": 13,
+      "backgroundColor": "var(--card)",
+      "borderColor": "var(--border)",
+      "borderRadius": 8,
+      "padding": 16,
+      "dividerColor": "var(--border)"
+    }
+  },
+  "dataMapping": {
+    "type": "aggregate",
+    "yField": "{{QUANTITATIVE_COL_CURRENT}}",
+    "compareField": "{{QUANTITATIVE_COL_PREVIOUS}}",
+    "aggregation": "sum"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000, "changeFormat": "percentage", "changeDecimalPlaces": 1 },
+  "validation": { "maxDataPoints": 1 }
+}

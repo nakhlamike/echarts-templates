@@ -1,0 +1,94 @@
+{
+  "id": "bar_with_target",
+  "name": "Bar Chart with Target Line",
+  "description": "Vertical bar chart with a horizontal dashed target/goal line overlay using markLine",
+  "category": "general",
+  "tags": ["target", "goal", "benchmark", "bar", "markLine", "kpi"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category names for x-axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value for bar height", "constraints": { "minCardinality": 2 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Target/goal value for the reference line" }
+    ],
+    "minRows": 2,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 4, "minHeight": 3, "preferredWidth": 6, "preferredHeight": 4 },
+  "chartType": "bar",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "12%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [{
+      "type": "bar",
+      "data": "{{Y_DATA}}",
+      "barMaxWidth": 48,
+      "itemStyle": {
+        "borderRadius": [4, 4, 0, 0],
+        "color": "var(--chart-1)"
+      },
+      "emphasis": {
+        "itemStyle": { "opacity": 0.85 }
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": "none",
+        "lineStyle": {
+          "type": "dashed",
+          "color": "var(--chart-5)",
+          "width": 2
+        },
+        "label": {
+          "show": true,
+          "position": "insideEndTop",
+          "fontSize": 11,
+          "color": "var(--muted-foreground)",
+          "formatter": "Target: {{TARGET_VALUE}}"
+        },
+        "data": [
+          { "yAxis": "{{TARGET_VALUE}}", "name": "Target" }
+        ]
+      }
+    }],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "categorical",
+    "xField": "{{CATEGORICAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "targetValue": "{{TARGET_VALUE}}",
+    "sortBy": "natural_order"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{CATEGORICAL_COL}}",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false }
+}

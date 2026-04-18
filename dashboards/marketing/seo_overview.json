@@ -1,0 +1,18 @@
+{
+  "id": "marketing_seo_overview",
+  "name": "SEO Overview Dashboard",
+  "category": "marketing",
+  "description": "SEO performance tracking with organic sessions, rankings, search visibility, and top-performing content",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Organic Sessions" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Rankings" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Clicks" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Impressions" } },
+      { "templateId": "multi_metric_comparison", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "SEO Trends" } },
+      { "templateId": "horizontal_bar", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "Top Pages" } },
+      { "templateId": "top_performers_table", "x": 0, "y": 6, "w": 12, "h": 5, "overrides": { "title": "Top Keywords" } }
+    ]
+  }
+}

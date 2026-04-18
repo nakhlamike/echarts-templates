@@ -1,0 +1,84 @@
+{
+  "id": "variance_bar",
+  "name": "Variance Bar Chart",
+  "description": "Positive/negative variance chart with green bars for positive values and red bars for negative values",
+  "category": "financial",
+  "tags": ["variance", "positive-negative", "deviation", "financial", "bar", "diverging"],
+  "industries": ["finance", "accounting", "enterprise"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category or line item names", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Variance value (positive or negative)", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 2,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 6, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "bar",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "15%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "lineStyle": { "color": "var(--border)" } },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "rotate": 30, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [{
+      "type": "bar",
+      "data": "{{Y_DATA}}",
+      "barMaxWidth": 48,
+      "itemStyle": {
+        "borderRadius": "{{VARIANCE_BORDER_RADIUS}}",
+        "color": "{{VARIANCE_COLOR_FUNCTION}}"
+      },
+      "emphasis": {
+        "itemStyle": { "opacity": 0.85 }
+      },
+      "label": {
+        "show": true,
+        "position": "{{VARIANCE_LABEL_POSITION}}",
+        "fontSize": 11,
+        "color": "var(--muted-foreground)",
+        "formatter": "{{LABEL_FORMATTER}}"
+      }
+    }],
+    "_colorLogic": {
+      "positive": "#22c55e",
+      "negative": "#ef4444",
+      "description": "Color is determined by value sign: green (#22c55e) for positive, red (#ef4444) for negative"
+    },
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "categorical",
+    "xField": "{{CATEGORICAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "sortBy": "natural_order",
+    "colorBySign": true
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000, "showSign": true },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{CATEGORICAL_COL}}",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false, "allowNegativeValues": true }
+}

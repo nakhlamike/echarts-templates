@@ -1,0 +1,133 @@
+{
+  "id": "sales_pipeline_funnel",
+  "name": "Sales Pipeline Funnel",
+  "description": "A funnel chart visualizing sales pipeline stages from Leads through Closed Won, with descending sort and inside labels.",
+  "category": "sales",
+  "tags": ["funnel", "sales", "pipeline", "conversion", "stages", "deals"],
+  "industries": ["sales", "general", "saas", "retail", "finance"],
+  "chartType": "funnel",
+  "dataShape": {
+    "requiredColumns": [
+      {
+        "role": "stage",
+        "type": "string",
+        "description": "Pipeline stage name"
+      },
+      {
+        "role": "value",
+        "type": "number",
+        "description": "Number of deals or value at each stage"
+      }
+    ],
+    "optionalColumns": [
+      {
+        "name": "conversionRate",
+        "type": "number",
+        "description": "Conversion rate from previous stage as a percentage"
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "description": "Optional custom color override per stage"
+      }
+    ]
+  },
+  "layout": {
+    "preferredWidth": 6,
+    "preferredHeight": 5,
+    "minWidth": 4,
+    "minHeight": 4
+  },
+  "echartsOption": {
+    "color": [
+      "var(--chart-color-1, #5470c6)",
+      "var(--chart-color-2, #73c0de)",
+      "var(--chart-color-3, #91cc75)",
+      "var(--chart-color-4, #fac858)",
+      "var(--chart-color-5, #ee6666)"
+    ],
+    "tooltip": {
+      "trigger": "item",
+      "formatter": "{b}: {c}",
+      "backgroundColor": "var(--tooltip-bg, rgba(50, 50, 50, 0.9))",
+      "textStyle": {
+        "color": "var(--tooltip-text-color, #fff)",
+        "fontSize": 13
+      },
+      "borderColor": "var(--tooltip-border-color, transparent)",
+      "borderWidth": 1
+    },
+    "legend": {
+      "show": false
+    },
+    "series": [
+      {
+        "name": "Sales Pipeline",
+        "type": "funnel",
+        "left": "10%",
+        "top": "5%",
+        "bottom": "5%",
+        "width": "80%",
+        "min": 0,
+        "minSize": "10%",
+        "maxSize": "100%",
+        "sort": "descending",
+        "gap": 2,
+        "label": {
+          "show": true,
+          "position": "inside",
+          "formatter": "{b}\n{c}",
+          "fontSize": 13,
+          "color": "var(--funnel-label-color, #fff)",
+          "fontWeight": "bold"
+        },
+        "labelLine": {
+          "show": false
+        },
+        "itemStyle": {
+          "borderColor": "var(--chart-bg, #fff)",
+          "borderWidth": 1,
+          "opacity": 0.9
+        },
+        "emphasis": {
+          "label": {
+            "fontSize": 15,
+            "fontWeight": "bold"
+          },
+          "itemStyle": {
+            "opacity": 1,
+            "shadowBlur": 10,
+            "shadowColor": "rgba(0, 0, 0, 0.2)"
+          }
+        },
+        "data": [
+          { "value": 1200, "name": "Leads" },
+          { "value": 800, "name": "Qualified" },
+          { "value": 500, "name": "Proposal" },
+          { "value": 300, "name": "Negotiation" },
+          { "value": 150, "name": "Closed Won" }
+        ]
+      }
+    ]
+  },
+  "dataMapping": {
+    "type": "categorical",
+    "categoryField": "stage",
+    "valueField": "value",
+    "defaultStages": ["Leads", "Qualified", "Proposal", "Negotiation", "Closed Won"],
+    "sortOrder": "descending"
+  },
+  "formatting": {
+    "valueFormat": "number",
+    "showValue": true,
+    "showLabel": true,
+    "showConversionRate": false
+  },
+  "validation": {
+    "minStages": 3,
+    "maxStages": 8,
+    "requirePositiveValues": true,
+    "requireDescendingValues": false,
+    "minValue": 0
+  }
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "metric": "Revenue",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_sparkline", "top_n_categories", "revenue_waterfall", "bar_line_overlay"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Gross Profit",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "pl_waterfall", "budget_vs_actual"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Net Income",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "pl_waterfall", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Operating Expenses",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "standard_donut", "top_n_categories", "stacked_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Gross Margin",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "EBITDA",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "pl_waterfall", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Cash Flow",
+    "primaryTemplate": "cumulative_area",
+    "secondaryTemplates": ["single_metric", "revenue_waterfall", "bar_line_overlay"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Accounts Receivable",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "horizontal_bar", "top_performers_table"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Accounts Payable",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "horizontal_bar", "top_performers_table"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Budget Variance",
+    "primaryTemplate": "variance_bar",
+    "secondaryTemplates": ["budget_vs_actual", "single_metric", "period_comparison_table"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Burn Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "target_attainment_gauge"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "MRR",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "revenue_waterfall", "metric_with_sparkline", "stacked_bar"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "ARR",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "New MRR",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "top_n_categories", "grouped_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Churned MRR",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "variance_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Net New MRR",
+    "primaryTemplate": "revenue_waterfall",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "variance_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Customer Churn Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "target_attainment_gauge", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Revenue Churn Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Active Subscriptions",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "stacked_bar", "grouped_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "ARPU",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "LTV/CAC Ratio",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "CAC",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "NPS",
+    "primaryTemplate": "health_score_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Deals Closed Won",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "top_n_categories", "grouped_bar", "bar_line_overlay"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Deal Amount",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "top_n_categories", "horizontal_bar"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Pipeline Value",
+    "primaryTemplate": "sales_pipeline_funnel",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "stacked_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Win Rate",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "bar_line_overlay"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Average Deal Size",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Sales Cycle Length",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "horizontal_bar", "metric_with_comparison"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Leads Generated",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "conversion_funnel", "top_n_categories", "stacked_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Lead Conversion Rate",
+    "primaryTemplate": "conversion_funnel",
+    "secondaryTemplates": ["single_metric", "target_attainment_gauge", "single_metric_trend"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Quota Attainment",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "horizontal_bar", "multi_dimension_radar"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Impressions",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "stacked_bar", "bar_line_overlay"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Clicks",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "top_n_categories"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "CTR",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "target_attainment_gauge", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "CPC",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "horizontal_bar"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "CPL",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "top_n_categories"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "CPA",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Ad Spend",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "standard_donut", "stacked_bar", "budget_vs_actual"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "ROAS",
+    "primaryTemplate": "bar_line_overlay",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "target_attainment_gauge"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Sessions",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "stacked_bar", "multi_metric_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Users",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "grouped_bar", "multi_metric_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Bounce Rate",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "target_attainment_gauge", "metric_with_comparison"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Page Views",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "top_n_categories", "horizontal_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Avg Session Duration",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Email Open Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "target_attainment_gauge", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Email Click Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "metric_with_comparison"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Organic Traffic",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "multi_metric_comparison", "stacked_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Social Media Engagement",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "stacked_bar", "standard_donut"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Orders",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "grouped_bar"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Average Order Value",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Cart Abandonment Rate",
+    "primaryTemplate": "conversion_funnel",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "target_attainment_gauge"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Total Sales",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "top_n_categories", "stacked_bar", "revenue_waterfall"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Net Sales",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "revenue_waterfall"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Refunds",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "top_n_categories"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Customer Lifetime Value",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "horizontal_bar"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "New Customers",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "grouped_bar", "bar_line_overlay"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Returning Customers",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "grouped_bar", "bar_line_overlay"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Tickets Created",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "stacked_bar", "bar_line_overlay"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Tickets Resolved",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "grouped_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "First Response Time",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "target_attainment_gauge", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Average Resolution Time",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "horizontal_bar"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "CSAT",
+    "primaryTemplate": "health_score_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "SLA Compliance Rate",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Ticket Backlog",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "stacked_bar", "metric_with_comparison"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Headcount",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "standard_donut", "stacked_bar"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Attrition Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "target_attainment_gauge", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Time to Hire",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "metric_with_comparison", "horizontal_bar"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Open Positions",
+    "primaryTemplate": "single_metric",
+    "secondaryTemplates": ["single_metric_trend", "standard_donut", "horizontal_bar"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Sprint Velocity",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Cycle Time",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "horizontal_bar"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Deployment Frequency",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "bar_line_overlay", "activity_heatmap"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Test Coverage",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Uptime",
+    "primaryTemplate": "target_attainment_gauge",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Error Rate",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "target_attainment_gauge", "bar_line_overlay"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "DAU",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "multi_metric_comparison", "activity_heatmap"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "MAU",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "multi_metric_comparison", "metric_with_comparison"],
+    "dashboardPosition": "hero"
+  },
+  {
+    "metric": "Conversion Rate",
+    "primaryTemplate": "conversion_funnel",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "target_attainment_gauge", "bar_line_overlay"],
+    "dashboardPosition": "primary"
+  },
+  {
+    "metric": "Inventory Turnover",
+    "primaryTemplate": "single_metric_trend",
+    "secondaryTemplates": ["single_metric", "metric_with_comparison", "bar_line_overlay"],
+    "dashboardPosition": "secondary"
+  },
+  {
+    "metric": "Products Sold",
+    "primaryTemplate": "top_n_categories",
+    "secondaryTemplates": ["single_metric", "single_metric_trend", "horizontal_bar"],
+    "dashboardPosition": "primary"
+  }
+]

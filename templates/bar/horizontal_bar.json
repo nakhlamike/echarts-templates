@@ -1,0 +1,79 @@
+{
+  "id": "horizontal_bar",
+  "name": "Horizontal Bar Chart",
+  "description": "Horizontal bar chart ideal for long category names, ranked lists, and comparison of named items",
+  "category": "general",
+  "tags": ["horizontal", "ranking", "comparison", "bar", "named-items"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category names for y-axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value for bar length", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 2,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 4, "minHeight": 3, "preferredWidth": 6, "preferredHeight": 5 },
+  "chartType": "horizontal_bar",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "8%", "bottom": "8%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "yAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "width": 120, "overflow": "truncate" },
+      "splitLine": { "show": false },
+      "inverse": true
+    },
+    "xAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{X_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [{
+      "type": "bar",
+      "data": "{{Y_DATA}}",
+      "barMaxWidth": 32,
+      "itemStyle": {
+        "borderRadius": [0, 4, 4, 0],
+        "color": "var(--chart-1)"
+      },
+      "emphasis": {
+        "itemStyle": { "opacity": 0.85 }
+      },
+      "label": {
+        "show": true,
+        "position": "right",
+        "fontSize": 11,
+        "color": "var(--muted-foreground)",
+        "formatter": "{{LABEL_FORMATTER}}"
+      }
+    }],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "categorical",
+    "xField": "{{CATEGORICAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "sortBy": "value_desc"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{QUANTITATIVE_COL}} DESC",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false }
+}

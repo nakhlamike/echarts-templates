@@ -1,0 +1,18 @@
+{
+  "id": "sales_rep_performance",
+  "name": "Sales Rep Performance Dashboard",
+  "category": "sales",
+  "description": "Individual sales rep performance with rankings, multi-dimensional analysis, and period comparisons",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Revenue" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Deals Closed" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "percent" }, "title": "Quota Attainment" } },
+      { "templateId": "target_attainment_gauge", "x": 9, "y": 0, "w": 3, "h": 2 },
+      { "templateId": "horizontal_bar", "x": 0, "y": 2, "w": 6, "h": 4, "overrides": { "title": "Rep Rankings" } },
+      { "templateId": "multi_dimension_radar", "x": 6, "y": 2, "w": 6, "h": 4 },
+      { "templateId": "period_comparison_table", "x": 0, "y": 6, "w": 12, "h": 5 }
+    ]
+  }
+}

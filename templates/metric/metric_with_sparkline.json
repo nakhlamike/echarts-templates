@@ -1,0 +1,97 @@
+{
+  "id": "metric_with_sparkline",
+  "name": "Metric with Sparkline",
+  "description": "Displays a single KPI value with a mini sparkline chart showing the trend over time",
+  "category": "general",
+  "tags": ["kpi", "metric", "sparkline", "trend", "time-series"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Metric values over time", "constraints": { "minCardinality": 1, "maxCardinality": 1 } },
+      { "role": "temporal", "description": "Time dimension for sparkline", "constraints": { "minCardinality": 1, "maxCardinality": 1 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Previous period value for comparison" }
+    ],
+    "minRows": 2,
+    "maxRows": 100
+  },
+  "layout": { "minWidth": 2, "minHeight": 3, "preferredWidth": 3, "preferredHeight": 3 },
+  "chartType": "metric",
+  "echartsOption": {
+    "_componentType": "metric_card_with_sparkline",
+    "value": "{{CURRENT_VALUE}}",
+    "previousValue": "{{PREVIOUS_VALUE}}",
+    "label": "{{METRIC_LABEL}}",
+    "trend": {
+      "direction": "{{TREND_DIRECTION}}",
+      "percentage": "{{TREND_PERCENTAGE}}",
+      "isPositiveGood": true
+    },
+    "style": {
+      "valueColor": "var(--foreground)",
+      "valueFontSize": 32,
+      "labelColor": "var(--muted-foreground)",
+      "labelFontSize": 13,
+      "trendUpColor": "var(--chart-positive)",
+      "trendDownColor": "var(--chart-negative)",
+      "trendFontSize": 13,
+      "backgroundColor": "var(--card)",
+      "borderColor": "var(--border)",
+      "borderRadius": 8,
+      "padding": 16
+    },
+    "sparkline": {
+      "grid": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0
+      },
+      "xAxis": {
+        "type": "category",
+        "show": false,
+        "boundaryGap": false
+      },
+      "yAxis": {
+        "type": "value",
+        "show": false
+      },
+      "series": [
+        {
+          "type": "line",
+          "smooth": true,
+          "symbol": "none",
+          "lineStyle": {
+            "width": 2,
+            "color": "var(--chart-1)"
+          },
+          "areaStyle": {
+            "color": {
+              "type": "linear",
+              "x": 0,
+              "y": 0,
+              "x2": 0,
+              "y2": 1,
+              "colorStops": [
+                { "offset": 0, "color": "var(--chart-1-alpha-30)" },
+                { "offset": 1, "color": "var(--chart-1-alpha-05)" }
+              ]
+            }
+          },
+          "data": "{{SPARKLINE_DATA}}"
+        }
+      ],
+      "tooltip": { "show": false },
+      "animation": false
+    }
+  },
+  "dataMapping": {
+    "type": "timeseries",
+    "xField": "{{TEMPORAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "aggregation": "last"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "validation": { "maxDataPoints": 100 }
+}

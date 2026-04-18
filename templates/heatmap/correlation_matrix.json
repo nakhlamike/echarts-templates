@@ -1,0 +1,101 @@
+{
+  "id": "correlation_matrix",
+  "name": "Correlation Matrix",
+  "description": "Square heatmap displaying pairwise correlation coefficients between variables, using a diverging color scale from blue (-1) through white (0) to red (+1)",
+  "category": "general",
+  "tags": ["heatmap", "correlation", "matrix", "statistical", "pairwise"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Row variable name", "constraints": { "dataTypes": ["string"] } },
+      { "role": "categorical", "description": "Column variable name", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Correlation coefficient value (-1 to 1)", "constraints": { "minCardinality": 4 } }
+    ],
+    "minRows": 4,
+    "maxRows": 400
+  },
+  "layout": { "minWidth": 5, "minHeight": 5, "preferredWidth": 6, "preferredHeight": 6 },
+  "chartType": "heatmap",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "10%", "bottom": "12%", "top": "8%", "containLabel": true },
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "formatter": "{{CORRELATION_TOOLTIP_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{VARIABLE_NAMES}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "rotate": 45, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false },
+      "splitArea": { "show": false }
+    },
+    "yAxis": {
+      "type": "category",
+      "data": "{{VARIABLE_NAMES}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false },
+      "splitArea": { "show": false }
+    },
+    "visualMap": {
+      "min": -1,
+      "max": 1,
+      "calculable": true,
+      "orient": "vertical",
+      "right": 0,
+      "top": "center",
+      "textStyle": { "color": "var(--muted-foreground)", "fontSize": 11 },
+      "inRange": {
+        "color": ["#3b82f6", "#93c5fd", "#ffffff", "#fca5a5", "#ef4444"]
+      },
+      "itemWidth": 12,
+      "itemHeight": 120
+    },
+    "series": [
+      {
+        "name": "Correlation",
+        "type": "heatmap",
+        "data": "{{HEATMAP_DATA}}",
+        "label": {
+          "show": true,
+          "fontSize": 11,
+          "color": "var(--popover-foreground)",
+          "formatter": "{{CORRELATION_LABEL_FORMATTER}}"
+        },
+        "itemStyle": {
+          "borderColor": "var(--popover)",
+          "borderWidth": 2,
+          "borderRadius": 2
+        },
+        "emphasis": {
+          "itemStyle": {
+            "borderColor": "var(--border)",
+            "borderWidth": 2,
+            "shadowBlur": 6,
+            "shadowColor": "rgba(0, 0, 0, 0.15)"
+          }
+        }
+      }
+    ],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "correlationMatrix",
+    "rowField": "{{ROW_VAR_COL}}",
+    "colField": "{{COL_VAR_COL}}",
+    "valueField": "{{CORRELATION_COL}}"
+  },
+  "formatting": { "valueFormat": "decimal", "decimalPlaces": 2 },
+  "sqlTemplate": "SELECT {{ROW_VAR_COL}}, {{COL_VAR_COL}}, {{CORRELATION_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 400, "requiresTemporalAxis": false, "minValue": -1, "maxValue": 1 }
+}

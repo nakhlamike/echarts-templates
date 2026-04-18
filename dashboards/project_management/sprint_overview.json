@@ -1,0 +1,18 @@
+{
+  "id": "project_management_sprint_overview",
+  "name": "Sprint Overview Dashboard",
+  "category": "project_management",
+  "description": "Sprint tracking with velocity, task completion, burndown charts, work type distribution, and assignee performance",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Velocity" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Completed" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "title": "In Progress" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Blocked" } },
+      { "templateId": "stacked_bar", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "Sprint Burndown" } },
+      { "templateId": "standard_donut", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "By Type" } },
+      { "templateId": "top_performers_table", "x": 0, "y": 6, "w": 12, "h": 5, "overrides": { "title": "Assignees" } }
+    ]
+  }
+}

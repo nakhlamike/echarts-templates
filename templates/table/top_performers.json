@@ -1,0 +1,62 @@
+{
+  "id": "top_performers_table",
+  "name": "Top/Bottom Performers Table",
+  "description": "Ranked table of top or bottom performers with conditional formatting and trend indicators",
+  "category": "general",
+  "tags": ["table", "ranking", "performers", "leaderboard"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "identifier", "description": "Name or label for each row (e.g., sales rep, product, region)", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Primary metric to rank by" }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Secondary metric for comparison" },
+      { "role": "quantitative", "description": "Change or trend value" }
+    ],
+    "minRows": 3,
+    "maxRows": 100
+  },
+  "layout": { "minWidth": 4, "minHeight": 4, "preferredWidth": 6, "preferredHeight": 6 },
+  "chartType": "table",
+  "echartsOption": {
+    "_componentType": "data_table",
+    "columns": [
+      { "key": "rank", "label": "#", "width": 40, "align": "center" },
+      { "key": "{{IDENTIFIER_COL}}", "label": "{{IDENTIFIER_LABEL}}", "width": "auto", "align": "left" },
+      { "key": "{{QUANTITATIVE_COL}}", "label": "{{METRIC_LABEL}}", "width": 120, "align": "right", "format": "{{VALUE_FORMAT}}" },
+      { "key": "trend", "label": "Trend", "width": 80, "align": "center", "type": "sparkline" },
+      { "key": "change", "label": "Change", "width": 80, "align": "right", "type": "trend_badge" }
+    ],
+    "style": {
+      "headerBg": "var(--muted)",
+      "headerColor": "var(--muted-foreground)",
+      "headerFontSize": 12,
+      "rowBg": "var(--card)",
+      "rowAltBg": "var(--muted)",
+      "rowColor": "var(--foreground)",
+      "rowFontSize": 13,
+      "borderColor": "var(--border)",
+      "hoverBg": "var(--accent)",
+      "positiveColor": "var(--chart-positive)",
+      "negativeColor": "var(--chart-negative)",
+      "barMaxColor": "var(--chart-1)",
+      "barTrackColor": "var(--muted)"
+    },
+    "conditionalFormatting": {
+      "topN": { "count": 3, "style": { "fontWeight": "bold" } },
+      "dataBar": { "column": "{{QUANTITATIVE_COL}}", "maxWidth": "80%" }
+    },
+    "pagination": { "pageSize": 10, "showPageInfo": true }
+  },
+  "dataMapping": {
+    "type": "topN",
+    "xField": "{{IDENTIFIER_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "sortBy": "value_desc",
+    "limit": 25
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{IDENTIFIER_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{QUANTITATIVE_COL}} DESC LIMIT 25",
+  "validation": { "maxDataPoints": 100 }
+}

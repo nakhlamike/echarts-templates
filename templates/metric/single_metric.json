@@ -1,0 +1,52 @@
+{
+  "id": "single_metric",
+  "name": "Single Metric Card",
+  "description": "Displays a single KPI value with trend indicator and period-over-period comparison",
+  "category": "general",
+  "tags": ["kpi", "metric", "single-value", "trend"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Current metric value", "constraints": { "minCardinality": 1, "maxCardinality": 1 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Previous period value for comparison" },
+      { "role": "temporal", "description": "Time period label" }
+    ],
+    "minRows": 1,
+    "maxRows": 1
+  },
+  "layout": { "minWidth": 2, "minHeight": 2, "preferredWidth": 3, "preferredHeight": 2 },
+  "chartType": "metric",
+  "echartsOption": {
+    "_componentType": "metric_card",
+    "value": "{{CURRENT_VALUE}}",
+    "previousValue": "{{PREVIOUS_VALUE}}",
+    "label": "{{METRIC_LABEL}}",
+    "trend": {
+      "direction": "{{TREND_DIRECTION}}",
+      "percentage": "{{TREND_PERCENTAGE}}",
+      "isPositiveGood": true
+    },
+    "style": {
+      "valueColor": "var(--foreground)",
+      "valueFontSize": 32,
+      "labelColor": "var(--muted-foreground)",
+      "labelFontSize": 13,
+      "trendUpColor": "var(--chart-positive)",
+      "trendDownColor": "var(--chart-negative)",
+      "trendFontSize": 13,
+      "backgroundColor": "var(--card)",
+      "borderColor": "var(--border)",
+      "borderRadius": 8,
+      "padding": 16
+    }
+  },
+  "dataMapping": {
+    "type": "aggregate",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "aggregation": "sum"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "validation": { "maxDataPoints": 1 }
+}

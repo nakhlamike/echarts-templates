@@ -1,0 +1,92 @@
+{
+  "id": "trend_with_annotations",
+  "name": "Trend with Annotations",
+  "description": "Line chart with automatically annotated peak and valley values using markPoint indicators",
+  "category": "general",
+  "tags": ["trend", "time-series", "annotations", "peak", "valley", "min-max"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "temporal", "description": "Date/time column for x-axis", "constraints": { "dataTypes": ["date", "datetime", "string"] } },
+      { "role": "quantitative", "description": "Numeric value to plot", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 3,
+    "maxRows": 365
+  },
+  "layout": { "minWidth": 5, "minHeight": 3, "preferredWidth": 9, "preferredHeight": 5 },
+  "chartType": "line",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "12%", "top": "18%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": "auto", "rotate": 0, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [{
+      "type": "line",
+      "data": "{{Y_DATA}}",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "showSymbol": false,
+      "lineStyle": { "width": 2.5 },
+      "itemStyle": { "color": "var(--chart-1)" },
+      "areaStyle": { "opacity": 0.05 },
+      "markPoint": {
+        "symbol": "pin",
+        "symbolSize": 50,
+        "label": {
+          "show": true,
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "color": "#ffffff",
+          "formatter": "{{MARKPOINT_FORMATTER}}"
+        },
+        "data": [
+          {
+            "type": "max",
+            "name": "Peak",
+            "itemStyle": { "color": "var(--chart-2)" }
+          },
+          {
+            "type": "min",
+            "name": "Valley",
+            "itemStyle": { "color": "var(--chart-4)" }
+          }
+        ]
+      }
+    }],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "timeseries",
+    "xField": "{{TEMPORAL_COL}}",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "sortBy": "natural_order"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{TEMPORAL_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}} ORDER BY {{TEMPORAL_COL}}",
+  "validation": { "maxDataPoints": 365, "requiresTemporalAxis": true }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ecommerce_customer_analytics",
+  "name": "Customer Analytics Dashboard",
+  "category": "ecommerce",
+  "description": "Customer behavior analytics with new vs returning customers, CLV, retention, and segmentation",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "New Customers" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Returning Customers" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "CLV" } },
+      { "templateId": "metric_with_progress", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Retention Rate" } },
+      { "templateId": "grouped_bar", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "New vs Returning Customers" } },
+      { "templateId": "standard_donut", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "Customer Segments" } },
+      { "templateId": "top_performers_table", "x": 0, "y": 6, "w": 12, "h": 5 }
+    ]
+  }
+}

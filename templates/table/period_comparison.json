@@ -1,0 +1,69 @@
+{
+  "id": "period_comparison_table",
+  "name": "Period-over-Period Comparison Table",
+  "description": "Table comparing this period vs last period for multiple metrics with change and percentage change columns color-coded green/red",
+  "category": "general",
+  "tags": ["table", "comparison", "period", "trend", "change"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "identifier", "description": "Metric name or label for each row", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Current period value" },
+      { "role": "quantitative", "description": "Prior period value" }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Absolute change (current minus prior)" },
+      { "role": "quantitative", "description": "Percentage change" }
+    ],
+    "minRows": 1,
+    "maxRows": 50
+  },
+  "layout": { "minWidth": 6, "minHeight": 4, "preferredWidth": 8, "preferredHeight": 5 },
+  "chartType": "table",
+  "echartsOption": {
+    "_componentType": "data_table",
+    "columns": [
+      { "key": "{{IDENTIFIER_COL}}", "label": "Metric", "width": "auto", "align": "left" },
+      { "key": "{{CURRENT_PERIOD_COL}}", "label": "Current Period", "width": 130, "align": "right", "format": "{{VALUE_FORMAT}}" },
+      { "key": "{{PRIOR_PERIOD_COL}}", "label": "Prior Period", "width": 130, "align": "right", "format": "{{VALUE_FORMAT}}" },
+      { "key": "change", "label": "Change", "width": 110, "align": "right", "type": "trend_badge", "format": "{{VALUE_FORMAT}}" },
+      { "key": "pct_change", "label": "% Change", "width": 100, "align": "right", "type": "trend_badge", "format": "percent" }
+    ],
+    "style": {
+      "headerBg": "var(--muted)",
+      "headerColor": "var(--muted-foreground)",
+      "headerFontSize": 12,
+      "rowBg": "var(--card)",
+      "rowAltBg": "var(--muted)",
+      "rowColor": "var(--foreground)",
+      "rowFontSize": 13,
+      "borderColor": "var(--border)",
+      "hoverBg": "var(--accent)",
+      "positiveColor": "var(--chart-positive)",
+      "negativeColor": "var(--chart-negative)"
+    },
+    "conditionalFormatting": {
+      "colorCoded": {
+        "columns": ["change", "pct_change"],
+        "positive": { "color": "var(--chart-positive)" },
+        "negative": { "color": "var(--chart-negative)" },
+        "neutral": { "color": "var(--muted-foreground)" }
+      }
+    },
+    "pagination": { "pageSize": 15, "showPageInfo": true }
+  },
+  "dataMapping": {
+    "type": "comparison",
+    "xField": "{{IDENTIFIER_COL}}",
+    "yField": "{{CURRENT_PERIOD_COL}}",
+    "compareField": "{{PRIOR_PERIOD_COL}}",
+    "computedFields": {
+      "change": "{{CURRENT_PERIOD_COL}} - {{PRIOR_PERIOD_COL}}",
+      "pct_change": "({{CURRENT_PERIOD_COL}} - {{PRIOR_PERIOD_COL}}) / {{PRIOR_PERIOD_COL}}"
+    },
+    "sortBy": "original"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000, "percentDecimalPlaces": 1 },
+  "sqlTemplate": "SELECT {{IDENTIFIER_COL}}, {{CURRENT_PERIOD_COL}}, {{PRIOR_PERIOD_COL}}, ({{CURRENT_PERIOD_COL}} - {{PRIOR_PERIOD_COL}}) AS change, ROUND(({{CURRENT_PERIOD_COL}} - {{PRIOR_PERIOD_COL}}) * 100.0 / NULLIF({{PRIOR_PERIOD_COL}}, 0), 1) AS pct_change FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 50 }
+}

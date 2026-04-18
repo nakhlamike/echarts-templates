@@ -1,0 +1,118 @@
+{
+  "id": "category_breakdown_treemap",
+  "name": "Category Breakdown Treemap",
+  "description": "Hierarchical treemap showing nested category breakdown by value with breadcrumb navigation, labels inside rectangles, and bordered segments for visual clarity",
+  "category": "general",
+  "tags": ["treemap", "hierarchy", "breakdown", "composition", "nested"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category name", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Numeric value determining rectangle area", "constraints": { "minCardinality": 2 } }
+    ],
+    "optionalColumns": [
+      { "role": "categorical", "description": "Parent category for hierarchy", "constraints": { "dataTypes": ["string"] } }
+    ],
+    "minRows": 2,
+    "maxRows": 200
+  },
+  "layout": { "minWidth": 4, "minHeight": 3, "preferredWidth": 6, "preferredHeight": 4 },
+  "chartType": "treemap",
+  "echartsOption": {
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "formatter": "{{TREEMAP_TOOLTIP_FORMATTER}}"
+    },
+    "series": [
+      {
+        "name": "Categories",
+        "type": "treemap",
+        "data": "{{TREEMAP_DATA}}",
+        "width": "95%",
+        "height": "90%",
+        "top": "5%",
+        "left": "center",
+        "roam": false,
+        "nodeClick": "zoomToNode",
+        "breadcrumb": {
+          "show": true,
+          "bottom": 0,
+          "left": "center",
+          "itemStyle": {
+            "color": "var(--popover)",
+            "borderColor": "var(--border)",
+            "borderWidth": 1,
+            "textStyle": { "color": "var(--popover-foreground)", "fontSize": 11 }
+          },
+          "emphasis": {
+            "itemStyle": { "color": "var(--border)" }
+          }
+        },
+        "label": {
+          "show": true,
+          "position": "insideTopLeft",
+          "formatter": "{b}\n{c}",
+          "fontSize": 12,
+          "color": "#fff",
+          "textShadowBlur": 2,
+          "textShadowColor": "rgba(0,0,0,0.3)"
+        },
+        "upperLabel": {
+          "show": true,
+          "height": 24,
+          "fontSize": 12,
+          "color": "#fff",
+          "textShadowBlur": 2,
+          "textShadowColor": "rgba(0,0,0,0.3)"
+        },
+        "itemStyle": {
+          "borderColor": "var(--popover)",
+          "borderWidth": 2,
+          "gapWidth": 2,
+          "borderRadius": 4
+        },
+        "levels": [
+          {
+            "itemStyle": {
+              "borderColor": "var(--border)",
+              "borderWidth": 3,
+              "gapWidth": 3
+            }
+          },
+          {
+            "colorSaturation": [0.35, 0.6],
+            "itemStyle": {
+              "borderColorSaturation": 0.7,
+              "borderWidth": 2,
+              "gapWidth": 2
+            }
+          }
+        ],
+        "emphasis": {
+          "itemStyle": {
+            "borderColor": "var(--border)",
+            "borderWidth": 3
+          }
+        }
+      }
+    ],
+    "color": ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)", "var(--chart-5)", "var(--chart-6)", "var(--chart-7)", "var(--chart-8)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "hierarchical",
+    "nameField": "{{CATEGORICAL_COL}}",
+    "valueField": "{{QUANTITATIVE_COL}}",
+    "parentField": "{{PARENT_COL}}"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL}}, {{PARENT_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 200, "requiresTemporalAxis": false }
+}

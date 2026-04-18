@@ -1,0 +1,60 @@
+{
+  "id": "metric_with_bar",
+  "name": "Metric with Progress Bar",
+  "description": "Displays a metric value with a horizontal progress bar showing actual vs target",
+  "category": "general",
+  "tags": ["kpi", "metric", "progress-bar", "target", "goal", "horizontal"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Current metric value", "constraints": { "minCardinality": 1, "maxCardinality": 1 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Target or goal value" },
+      { "role": "temporal", "description": "Time period label" }
+    ],
+    "minRows": 1,
+    "maxRows": 1
+  },
+  "layout": { "minWidth": 2, "minHeight": 2, "preferredWidth": 3, "preferredHeight": 2 },
+  "chartType": "metric",
+  "echartsOption": {
+    "_componentType": "metric_card_with_bar",
+    "value": "{{CURRENT_VALUE}}",
+    "target": "{{TARGET_VALUE}}",
+    "label": "{{METRIC_LABEL}}",
+    "percentage": "{{PROGRESS_PERCENTAGE}}",
+    "style": {
+      "valueColor": "var(--foreground)",
+      "valueFontSize": 32,
+      "labelColor": "var(--muted-foreground)",
+      "labelFontSize": 13,
+      "targetLabelColor": "var(--muted-foreground)",
+      "targetLabelFontSize": 12,
+      "backgroundColor": "var(--card)",
+      "borderColor": "var(--border)",
+      "borderRadius": 8,
+      "padding": 16
+    },
+    "progressBar": {
+      "height": 8,
+      "borderRadius": 4,
+      "trackColor": "var(--muted)",
+      "fillColor": "var(--chart-1)",
+      "overflowColor": "var(--chart-positive)",
+      "percentage": "{{PROGRESS_PERCENTAGE}}",
+      "showLabel": true,
+      "labelPosition": "right",
+      "labelColor": "var(--muted-foreground)",
+      "labelFontSize": 12
+    }
+  },
+  "dataMapping": {
+    "type": "aggregate",
+    "yField": "{{QUANTITATIVE_COL}}",
+    "targetField": "{{TARGET_COL}}",
+    "aggregation": "sum"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000, "percentageDecimalPlaces": 0 },
+  "validation": { "maxDataPoints": 1 }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "sankey_flow",
+  "name": "Sankey Flow Diagram",
+  "description": "Flow visualization showing the movement of values between nodes through weighted links, ideal for depicting resource flows, user journeys, or budget allocations",
+  "category": "general",
+  "tags": ["sankey", "flow", "alluvial", "connections", "paths"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Source node name", "constraints": { "dataTypes": ["string"] } },
+      { "role": "categorical", "description": "Target node name", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Flow value (link weight)", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 2,
+    "maxRows": 200
+  },
+  "layout": { "minWidth": 6, "minHeight": 4, "preferredWidth": 8, "preferredHeight": 5 },
+  "chartType": "sankey",
+  "echartsOption": {
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "formatter": "{{SANKEY_TOOLTIP_FORMATTER}}"
+    },
+    "series": [
+      {
+        "name": "Flow",
+        "type": "sankey",
+        "data": "{{SANKEY_NODES}}",
+        "links": "{{SANKEY_LINKS}}",
+        "orient": "horizontal",
+        "layoutIterations": 32,
+        "nodeWidth": 20,
+        "nodeGap": 12,
+        "left": "5%",
+        "right": "15%",
+        "top": "5%",
+        "bottom": "5%",
+        "label": {
+          "show": true,
+          "position": "right",
+          "fontSize": 11,
+          "color": "var(--muted-foreground)"
+        },
+        "itemStyle": {
+          "borderColor": "var(--popover)",
+          "borderWidth": 1,
+          "borderRadius": 3
+        },
+        "lineStyle": {
+          "color": "gradient",
+          "opacity": 0.4,
+          "curveness": 0.5
+        },
+        "emphasis": {
+          "focus": "adjacency",
+          "lineStyle": { "opacity": 0.7 },
+          "itemStyle": {
+            "borderColor": "var(--border)",
+            "borderWidth": 2
+          }
+        }
+      }
+    ],
+    "color": ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)", "var(--chart-5)", "var(--chart-6)", "var(--chart-7)", "var(--chart-8)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "sankey",
+    "sourceField": "{{SOURCE_COL}}",
+    "targetField": "{{TARGET_COL}}",
+    "valueField": "{{QUANTITATIVE_COL}}"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{SOURCE_COL}}, {{TARGET_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 200, "requiresTemporalAxis": false, "requiresDirectedGraph": true }
+}

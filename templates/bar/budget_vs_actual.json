@@ -1,0 +1,87 @@
+{
+  "id": "budget_vs_actual",
+  "name": "Budget vs Actual",
+  "description": "Grouped bar chart comparing budgeted values against actual values for financial analysis",
+  "category": "financial",
+  "tags": ["budget", "actual", "comparison", "financial", "variance", "bar"],
+  "industries": ["finance", "accounting", "enterprise"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Budget line items or categories", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Budget/planned values", "constraints": { "minCardinality": 2 } },
+      { "role": "quantitative", "description": "Actual/realized values", "constraints": { "minCardinality": 2 } }
+    ],
+    "minRows": 2,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 6, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "grouped_bar",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "18%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "legend": {
+      "bottom": 0,
+      "textStyle": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "itemWidth": 12,
+      "itemHeight": 12,
+      "itemGap": 16
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "Budget",
+        "type": "bar",
+        "data": "{{BUDGET_DATA}}",
+        "barGap": "10%",
+        "barMaxWidth": 36,
+        "itemStyle": { "borderRadius": [4, 4, 0, 0], "color": "var(--chart-2)", "opacity": 0.55 },
+        "emphasis": { "itemStyle": { "opacity": 0.75 } }
+      },
+      {
+        "name": "Actual",
+        "type": "bar",
+        "data": "{{ACTUAL_DATA}}",
+        "barMaxWidth": 36,
+        "itemStyle": { "borderRadius": [4, 4, 0, 0], "color": "var(--chart-1)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      }
+    ],
+    "color": ["var(--chart-2)", "var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "multiSeries",
+    "xField": "{{CATEGORICAL_COL}}",
+    "yFields": ["{{BUDGET_COL}}", "{{ACTUAL_COL}}"],
+    "seriesNames": ["Budget", "Actual"],
+    "sortBy": "natural_order"
+  },
+  "formatting": { "valueFormat": "currency", "decimalPlaces": 0, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{BUDGET_COL}}, {{ACTUAL_COL}} FROM {{TABLE}} ORDER BY {{CATEGORICAL_COL}}",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false, "minSeries": 2, "maxSeries": 2 }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "stacked_bar_with_trend",
+  "name": "Stacked Bar with Trend Line",
+  "description": "Stacked bar series showing category breakdown with an overlaid trend line displaying the total, ideal for showing composition and overall trajectory simultaneously",
+  "category": "general",
+  "tags": ["combo", "stacked", "trend", "composition", "dual-axis"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category or time labels for x-axis", "constraints": { "dataTypes": ["string", "date", "datetime"] } },
+      { "role": "quantitative", "description": "First stacked segment value", "constraints": { "minCardinality": 2 } },
+      { "role": "quantitative", "description": "Second stacked segment value", "constraints": { "minCardinality": 2 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Third stacked segment value" },
+      { "role": "quantitative", "description": "Fourth stacked segment value" }
+    ],
+    "minRows": 2,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 6, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "combo_bar_line",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "18%", "top": "12%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" }
+    },
+    "legend": {
+      "bottom": 0,
+      "left": "center",
+      "textStyle": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "itemWidth": 16,
+      "itemHeight": 10,
+      "itemGap": 16
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": "auto", "rotate": 0, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "{{STACK_SERIES_1_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{STACK_SERIES_1_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": { "color": "var(--chart-1)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "{{STACK_SERIES_2_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{STACK_SERIES_2_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": { "color": "var(--chart-2)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "{{STACK_SERIES_3_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{STACK_SERIES_3_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": { "color": "var(--chart-3)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "{{STACK_SERIES_4_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{STACK_SERIES_4_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": { "borderRadius": [4, 4, 0, 0], "color": "var(--chart-4)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "Total Trend",
+        "type": "line",
+        "data": "{{TREND_DATA}}",
+        "smooth": true,
+        "symbol": "circle",
+        "symbolSize": 6,
+        "showSymbol": true,
+        "lineStyle": { "width": 2.5, "type": "dashed" },
+        "itemStyle": { "color": "var(--chart-5)" },
+        "z": 10
+      }
+    ],
+    "color": ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)", "var(--chart-5)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "stackedWithTrend",
+    "xField": "{{CATEGORICAL_COL}}",
+    "stackFields": ["{{QUANTITATIVE_COL_1}}", "{{QUANTITATIVE_COL_2}}", "{{QUANTITATIVE_COL_3}}", "{{QUANTITATIVE_COL_4}}"],
+    "trendField": "{{TOTAL_COL}}",
+    "sortBy": "natural_order"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL_1}}, {{QUANTITATIVE_COL_2}}, {{QUANTITATIVE_COL_3}}, {{QUANTITATIVE_COL_4}} FROM {{TABLE}} ORDER BY {{CATEGORICAL_COL}}",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false, "minSeries": 2, "maxSeries": 5 }
+}

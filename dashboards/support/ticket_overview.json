@@ -1,0 +1,19 @@
+{
+  "id": "support_ticket_overview",
+  "name": "Ticket Overview Dashboard",
+  "category": "support",
+  "description": "Support ticket tracking with open tickets, resolution metrics, response times, CSAT, and activity patterns",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Open Tickets" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Resolved Today" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Avg Response Time" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "percent" }, "title": "CSAT" } },
+      { "templateId": "stacked_bar", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "Tickets by Priority" } },
+      { "templateId": "standard_donut", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "By Category" } },
+      { "templateId": "bar_line_overlay", "x": 0, "y": 6, "w": 6, "h": 4, "overrides": { "title": "Volume & Resolution Time" } },
+      { "templateId": "activity_heatmap", "x": 6, "y": 6, "w": 6, "h": 4 }
+    ]
+  }
+}

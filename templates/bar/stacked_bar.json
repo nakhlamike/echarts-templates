@@ -1,0 +1,107 @@
+{
+  "id": "stacked_bar",
+  "name": "Stacked Bar Chart",
+  "description": "Stacked bars showing part-to-whole composition across categories",
+  "category": "general",
+  "tags": ["stacked", "composition", "part-to-whole", "bar", "breakdown"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Category names for x-axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "First segment value", "constraints": { "minCardinality": 2 } },
+      { "role": "quantitative", "description": "Second segment value", "constraints": { "minCardinality": 2 } }
+    ],
+    "optionalColumns": [
+      { "role": "quantitative", "description": "Optional third segment value" },
+      { "role": "quantitative", "description": "Optional fourth segment value" }
+    ],
+    "minRows": 2,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 6, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "stacked_bar",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "18%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "axis",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "axisPointer": { "type": "shadow" },
+      "valueFormatter": "{{VALUE_FORMATTER}}"
+    },
+    "legend": {
+      "bottom": 0,
+      "textStyle": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "itemWidth": 12,
+      "itemHeight": 12,
+      "itemGap": 16
+    },
+    "xAxis": {
+      "type": "category",
+      "data": "{{X_DATA}}",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "interval": 0, "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false }
+    },
+    "yAxis": {
+      "type": "value",
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)", "formatter": "{{Y_FORMATTER}}" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "{{SERIES_1_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{SERIES_1_DATA}}",
+        "barMaxWidth": 48,
+        "itemStyle": { "color": "var(--chart-1)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "{{SERIES_2_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{SERIES_2_DATA}}",
+        "itemStyle": { "color": "var(--chart-2)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "{{SERIES_3_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{SERIES_3_DATA}}",
+        "itemStyle": { "color": "var(--chart-3)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      },
+      {
+        "name": "{{SERIES_4_NAME}}",
+        "type": "bar",
+        "stack": "total",
+        "data": "{{SERIES_4_DATA}}",
+        "itemStyle": { "borderRadius": [4, 4, 0, 0], "color": "var(--chart-4)" },
+        "emphasis": { "itemStyle": { "opacity": 0.85 } }
+      }
+    ],
+    "color": ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "multiSeries",
+    "xField": "{{CATEGORICAL_COL}}",
+    "yFields": ["{{QUANTITATIVE_COL_1}}", "{{QUANTITATIVE_COL_2}}", "{{QUANTITATIVE_COL_3}}", "{{QUANTITATIVE_COL_4}}"],
+    "stackGroup": "total",
+    "sortBy": "natural_order"
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{CATEGORICAL_COL}}, {{QUANTITATIVE_COL_1}}, {{QUANTITATIVE_COL_2}}, {{QUANTITATIVE_COL_3}} FROM {{TABLE}} ORDER BY {{CATEGORICAL_COL}}",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false, "minSeries": 2, "maxSeries": 4 }
+}

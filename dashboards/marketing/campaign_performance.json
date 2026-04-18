@@ -1,0 +1,20 @@
+{
+  "id": "marketing_campaign_performance",
+  "name": "Campaign Performance Dashboard",
+  "category": "marketing",
+  "description": "Campaign metrics with impressions, clicks, conversions, spend efficiency, and channel breakdown",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Impressions" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Clicks" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "title": "Conversions" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "CPA" } },
+      { "templateId": "multi_metric_comparison", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "Campaign Trends" } },
+      { "templateId": "standard_donut", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "By Channel" } },
+      { "templateId": "bar_line_overlay", "x": 0, "y": 6, "w": 6, "h": 4, "overrides": { "title": "Spend & ROAS" } },
+      { "templateId": "conversion_funnel", "x": 6, "y": 6, "w": 6, "h": 4 },
+      { "templateId": "top_performers_table", "x": 0, "y": 10, "w": 12, "h": 5, "overrides": { "title": "Top Campaigns" } }
+    ]
+  }
+}

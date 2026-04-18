@@ -1,0 +1,20 @@
+{
+  "id": "saas_mrr_overview",
+  "name": "MRR Overview Dashboard",
+  "category": "saas",
+  "description": "Monthly recurring revenue tracking with ARR, net new MRR, churn rate, MRR movements, and component breakdown",
+  "layout": {
+    "columns": 12,
+    "widgets": [
+      { "templateId": "single_metric", "x": 0, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "MRR" } },
+      { "templateId": "single_metric", "x": 3, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "ARR" } },
+      { "templateId": "single_metric", "x": 6, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "currency" }, "title": "Net New MRR" } },
+      { "templateId": "single_metric", "x": 9, "y": 0, "w": 3, "h": 2, "overrides": { "formatting": { "valueFormat": "percent" }, "title": "Churn Rate" } },
+      { "templateId": "single_metric_trend", "x": 0, "y": 2, "w": 8, "h": 4, "overrides": { "title": "MRR Trend" } },
+      { "templateId": "revenue_waterfall", "x": 8, "y": 2, "w": 4, "h": 4, "overrides": { "title": "MRR Components" } },
+      { "templateId": "stacked_bar", "x": 0, "y": 6, "w": 6, "h": 4, "overrides": { "title": "MRR Movements" } },
+      { "templateId": "grouped_bar", "x": 6, "y": 6, "w": 6, "h": 4, "overrides": { "title": "New vs Churned" } },
+      { "templateId": "multi_metric_summary_table", "x": 0, "y": 10, "w": 12, "h": 5 }
+    ]
+  }
+}

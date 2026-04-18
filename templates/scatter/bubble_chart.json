@@ -1,0 +1,102 @@
+{
+  "id": "bubble_chart",
+  "name": "Bubble Chart",
+  "description": "Three-dimensional scatter plot where x and y represent two quantitative axes and bubble size encodes a third dimension, with tooltip showing all three values",
+  "category": "general",
+  "tags": ["scatter", "bubble", "three-variable", "multidimensional", "size-encoding"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Numeric value for x-axis", "constraints": { "minCardinality": 3 } },
+      { "role": "quantitative", "description": "Numeric value for y-axis", "constraints": { "minCardinality": 3 } },
+      { "role": "quantitative", "description": "Numeric value for bubble size", "constraints": { "minCardinality": 3 } }
+    ],
+    "optionalColumns": [
+      { "role": "categorical", "description": "Label for each data point", "constraints": { "dataTypes": ["string"] } },
+      { "role": "categorical", "description": "Group/category for color coding", "constraints": { "dataTypes": ["string"] } }
+    ],
+    "minRows": 3,
+    "maxRows": 500
+  },
+  "layout": { "minWidth": 6, "minHeight": 4, "preferredWidth": 8, "preferredHeight": 5 },
+  "chartType": "scatter",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "8%", "bottom": "15%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "formatter": "{{BUBBLE_TOOLTIP_FORMATTER}}"
+    },
+    "legend": {
+      "bottom": 0,
+      "left": "center",
+      "textStyle": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "itemWidth": 12,
+      "itemHeight": 12,
+      "itemGap": 16
+    },
+    "xAxis": {
+      "type": "value",
+      "name": "{{X_AXIS_NAME}}",
+      "nameLocation": "center",
+      "nameGap": 30,
+      "nameTextStyle": { "fontSize": 12, "color": "var(--muted-foreground)" },
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "yAxis": {
+      "type": "value",
+      "name": "{{Y_AXIS_NAME}}",
+      "nameLocation": "center",
+      "nameGap": 45,
+      "nameTextStyle": { "fontSize": 12, "color": "var(--muted-foreground)" },
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "{{SERIES_NAME}}",
+        "type": "scatter",
+        "data": "{{BUBBLE_DATA}}",
+        "symbolSize": "{{BUBBLE_SIZE_FUNCTION}}",
+        "itemStyle": {
+          "color": "var(--chart-1)",
+          "opacity": 0.65
+        },
+        "emphasis": {
+          "itemStyle": {
+            "opacity": 1,
+            "borderColor": "var(--border)",
+            "borderWidth": 2,
+            "shadowBlur": 8,
+            "shadowColor": "rgba(0, 0, 0, 0.2)"
+          }
+        }
+      }
+    ],
+    "color": ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)", "var(--chart-5)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "bubble",
+    "xField": "{{QUANTITATIVE_COL_1}}",
+    "yField": "{{QUANTITATIVE_COL_2}}",
+    "sizeField": "{{QUANTITATIVE_COL_3}}",
+    "labelField": "{{CATEGORICAL_COL}}",
+    "groupField": "{{GROUP_COL}}",
+    "sizeRange": [8, 60]
+  },
+  "formatting": { "valueFormat": "compact", "decimalPlaces": 1, "compactThreshold": 10000 },
+  "sqlTemplate": "SELECT {{QUANTITATIVE_COL_1}}, {{QUANTITATIVE_COL_2}}, {{QUANTITATIVE_COL_3}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 500, "requiresTemporalAxis": false }
+}

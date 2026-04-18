@@ -1,0 +1,125 @@
+{
+  "id": "half_donut_gauge",
+  "name": "Half Donut Gauge",
+  "description": "A semi-circle gauge chart for displaying percentage values (0-100%) with green, yellow, and red color zones.",
+  "category": "general",
+  "tags": ["gauge", "semi-circle", "percentage", "progress", "kpi", "half-donut"],
+  "industries": ["general", "operations", "manufacturing", "it", "sales"],
+  "chartType": "gauge",
+  "dataShape": {
+    "requiredColumns": [
+      {
+        "role": "value",
+        "type": "number",
+        "description": "Percentage value between 0 and 100"
+      }
+    ],
+    "optionalColumns": [
+      {
+        "name": "label",
+        "type": "string",
+        "description": "Label text displayed below the value"
+      },
+      {
+        "name": "target",
+        "type": "number",
+        "description": "Optional target value to display as a marker"
+      }
+    ]
+  },
+  "layout": {
+    "preferredWidth": 3,
+    "preferredHeight": 3,
+    "minWidth": 2,
+    "minHeight": 2
+  },
+  "echartsOption": {
+    "series": [
+      {
+        "type": "gauge",
+        "startAngle": 180,
+        "endAngle": 0,
+        "center": ["50%", "65%"],
+        "radius": "90%",
+        "min": 0,
+        "max": 100,
+        "splitNumber": 10,
+        "axisLine": {
+          "lineStyle": {
+            "width": 20,
+            "color": [
+              [0.3, "var(--gauge-danger-color, #ee6666)"],
+              [0.7, "var(--gauge-warning-color, #fac858)"],
+              [1, "var(--gauge-success-color, #91cc75)"]
+            ]
+          }
+        },
+        "pointer": {
+          "icon": "path://M12.8,0.7l12,40.1H0.7L12.8,0.7z",
+          "length": "55%",
+          "width": 8,
+          "offsetCenter": [0, "-10%"],
+          "itemStyle": {
+            "color": "var(--gauge-pointer-color, #464646)"
+          }
+        },
+        "axisTick": {
+          "length": 6,
+          "lineStyle": {
+            "color": "auto",
+            "width": 1
+          }
+        },
+        "splitLine": {
+          "length": 12,
+          "lineStyle": {
+            "color": "auto",
+            "width": 2
+          }
+        },
+        "axisLabel": {
+          "color": "var(--gauge-label-color, #666)",
+          "fontSize": 11,
+          "distance": -30,
+          "formatter": "{value}%"
+        },
+        "title": {
+          "show": true,
+          "offsetCenter": [0, "20%"],
+          "fontSize": 14,
+          "color": "var(--gauge-title-color, #999)"
+        },
+        "detail": {
+          "fontSize": 32,
+          "fontWeight": "bold",
+          "offsetCenter": [0, "-5%"],
+          "valueAnimation": true,
+          "formatter": "{value}%",
+          "color": "var(--gauge-value-color, #333)"
+        },
+        "data": [
+          {
+            "value": 0,
+            "name": ""
+          }
+        ]
+      }
+    ]
+  },
+  "dataMapping": {
+    "type": "single",
+    "valueField": "value",
+    "labelField": "label"
+  },
+  "formatting": {
+    "valueFormat": "percent",
+    "percentageDecimals": 1,
+    "showValue": true
+  },
+  "validation": {
+    "minValue": 0,
+    "maxValue": 100,
+    "requirePositiveValues": true,
+    "singleValueOnly": true
+  }
+}

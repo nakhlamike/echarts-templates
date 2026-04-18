@@ -1,0 +1,100 @@
+{
+  "id": "activity_heatmap",
+  "name": "Activity Heatmap",
+  "description": "Day-of-week by hour-of-day heatmap showing activity intensity, with hours (0-23) on x-axis and days (Mon-Sun) on y-axis, using a gradient from light to dark",
+  "category": "general",
+  "tags": ["heatmap", "activity", "time-pattern", "day-hour", "density"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "categorical", "description": "Hour of day (0-23) for x-axis", "constraints": { "dataTypes": ["number", "string"] } },
+      { "role": "categorical", "description": "Day of week for y-axis", "constraints": { "dataTypes": ["string"] } },
+      { "role": "quantitative", "description": "Activity count or intensity value", "constraints": { "minCardinality": 1 } }
+    ],
+    "minRows": 7,
+    "maxRows": 168
+  },
+  "layout": { "minWidth": 6, "minHeight": 3, "preferredWidth": 8, "preferredHeight": 4 },
+  "chartType": "heatmap",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "8%", "bottom": "12%", "top": "8%", "containLabel": true },
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "formatter": "{{HEATMAP_TOOLTIP_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "category",
+      "data": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23"],
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false },
+      "splitArea": { "show": false }
+    },
+    "yAxis": {
+      "type": "category",
+      "data": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "show": false },
+      "splitArea": { "show": false }
+    },
+    "visualMap": {
+      "min": 0,
+      "max": "{{MAX_VALUE}}",
+      "calculable": true,
+      "orient": "vertical",
+      "right": 0,
+      "top": "center",
+      "textStyle": { "color": "var(--muted-foreground)", "fontSize": 11 },
+      "inRange": {
+        "color": ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)"]
+      },
+      "itemWidth": 12,
+      "itemHeight": 120
+    },
+    "series": [
+      {
+        "name": "Activity",
+        "type": "heatmap",
+        "data": "{{HEATMAP_DATA}}",
+        "label": {
+          "show": false
+        },
+        "itemStyle": {
+          "borderColor": "var(--popover)",
+          "borderWidth": 2,
+          "borderRadius": 2
+        },
+        "emphasis": {
+          "itemStyle": {
+            "borderColor": "var(--border)",
+            "borderWidth": 2,
+            "shadowBlur": 6,
+            "shadowColor": "rgba(0, 0, 0, 0.15)"
+          }
+        }
+      }
+    ],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "heatmap",
+    "xField": "{{HOUR_COL}}",
+    "yField": "{{DAY_COL}}",
+    "valueField": "{{QUANTITATIVE_COL}}",
+    "xCategories": ["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23"],
+    "yCategories": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]
+  },
+  "formatting": { "valueFormat": "number", "decimalPlaces": 0 },
+  "sqlTemplate": "SELECT {{HOUR_COL}}, {{DAY_COL}}, {{QUANTITATIVE_COL}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 168, "requiresTemporalAxis": false }
+}

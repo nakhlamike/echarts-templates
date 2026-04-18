@@ -1,0 +1,89 @@
+{
+  "id": "correlation_scatter",
+  "name": "Correlation Scatter Plot",
+  "description": "Scatter plot showing the relationship between two quantitative variables, with tooltip displaying both dimensions and optional fixed or proportional symbol sizing",
+  "category": "general",
+  "tags": ["scatter", "correlation", "relationship", "two-variable", "regression"],
+  "industries": ["all"],
+  "dataShape": {
+    "requiredColumns": [
+      { "role": "quantitative", "description": "Numeric value for x-axis dimension", "constraints": { "minCardinality": 5 } },
+      { "role": "quantitative", "description": "Numeric value for y-axis dimension", "constraints": { "minCardinality": 5 } }
+    ],
+    "optionalColumns": [
+      { "role": "categorical", "description": "Optional label for each data point", "constraints": { "dataTypes": ["string"] } }
+    ],
+    "minRows": 5,
+    "maxRows": 2000
+  },
+  "layout": { "minWidth": 4, "minHeight": 4, "preferredWidth": 6, "preferredHeight": 4 },
+  "chartType": "scatter",
+  "echartsOption": {
+    "grid": { "left": "3%", "right": "4%", "bottom": "12%", "top": "10%", "containLabel": true },
+    "tooltip": {
+      "trigger": "item",
+      "backgroundColor": "var(--popover)",
+      "borderColor": "var(--border)",
+      "borderWidth": 1,
+      "textStyle": { "fontSize": 13, "color": "var(--popover-foreground)" },
+      "confine": true,
+      "formatter": "{{SCATTER_TOOLTIP_FORMATTER}}"
+    },
+    "xAxis": {
+      "type": "value",
+      "name": "{{X_AXIS_NAME}}",
+      "nameLocation": "center",
+      "nameGap": 30,
+      "nameTextStyle": { "fontSize": 12, "color": "var(--muted-foreground)" },
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "yAxis": {
+      "type": "value",
+      "name": "{{Y_AXIS_NAME}}",
+      "nameLocation": "center",
+      "nameGap": 45,
+      "nameTextStyle": { "fontSize": 12, "color": "var(--muted-foreground)" },
+      "axisLine": { "show": false },
+      "axisTick": { "show": false },
+      "axisLabel": { "fontSize": 11, "color": "var(--muted-foreground)" },
+      "splitLine": { "lineStyle": { "type": "dashed", "color": "var(--border)", "opacity": 0.5 } }
+    },
+    "series": [
+      {
+        "name": "{{SERIES_NAME}}",
+        "type": "scatter",
+        "data": "{{SCATTER_DATA}}",
+        "symbolSize": 10,
+        "itemStyle": {
+          "color": "var(--chart-1)",
+          "opacity": 0.7
+        },
+        "emphasis": {
+          "itemStyle": {
+            "opacity": 1,
+            "borderColor": "var(--border)",
+            "borderWidth": 2,
+            "shadowBlur": 6,
+            "shadowColor": "rgba(0, 0, 0, 0.15)"
+          }
+        }
+      }
+    ],
+    "color": ["var(--chart-1)"],
+    "animation": true,
+    "animationDuration": 500,
+    "animationEasing": "cubicOut"
+  },
+  "dataMapping": {
+    "type": "scatter",
+    "xField": "{{QUANTITATIVE_COL_1}}",
+    "yField": "{{QUANTITATIVE_COL_2}}",
+    "labelField": "{{CATEGORICAL_COL}}"
+  },
+  "formatting": { "valueFormat": "number", "decimalPlaces": 2 },
+  "sqlTemplate": "SELECT {{QUANTITATIVE_COL_1}}, {{QUANTITATIVE_COL_2}} FROM {{TABLE}}",
+  "validation": { "maxDataPoints": 2000, "requiresTemporalAxis": false }
+}
