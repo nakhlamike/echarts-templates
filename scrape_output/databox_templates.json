@@ -1,0 +1,1276 @@
+[
+  {
+    "name": "AccuRanker Domain Overview",
+    "category": "Marketing",
+    "subcategory": "AccuRanker",
+    "url": "https://databox.com/dashboard-examples/accuranker-domain-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "ActiveCampaign Account Overview",
+    "category": "Marketing",
+    "subcategory": "ActiveCampaign",
+    "url": "https://databox.com/dashboard-examples/activecampaign-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Adobe Analytics Overview Dashboard",
+    "category": "Marketing",
+    "subcategory": "Adobe Analytics",
+    "url": "https://databox.com/dashboard-examples/adobe-analtyics-store-overview",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads PPC Performance",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/adwords-ppc-performance",
+    "metrics": []
+  },
+  {
+    "name": "Ahrefs SEO Enterprise Overview",
+    "category": "Marketing",
+    "subcategory": "Ahrefs",
+    "url": "https://databox.com/dashboard-examples/ahrefs-seo-enterprise-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Appfigures Ad Campaign Performance",
+    "category": "Software Development",
+    "subcategory": "Appfigures",
+    "url": "https://databox.com/dashboard-examples/appfigures-ad-campaign-performance-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Appfigures Sales Performance",
+    "category": "Software Development",
+    "subcategory": "Appfigures",
+    "url": "https://databox.com/dashboard-examples/appfigures-sales-performance-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Appfigures Subscriptions Overview",
+    "category": "Software Development",
+    "subcategory": "Appfigures",
+    "url": "https://databox.com/dashboard-examples/appfigures-subscriptions-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Website Leads Conversion Dashboard",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/best-website-leads-conversion-track-lead-sources-rates",
+    "metrics": []
+  },
+  {
+    "name": "BigCommerce Paid Ads Performance (Google Ads + Facebook Ads)",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/bigcommerce-paid-ads-performance-google-ads-facebook-ads-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Bitbucket Overview Dashboard",
+    "category": "Software Development",
+    "subcategory": "Bitbucket",
+    "url": "https://databox.com/dashboard-examples/bitbucket-overview",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Blog Performance Tracking",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/blog-performance-tracking-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "CallRail Overview Dashboard",
+    "category": "Sales",
+    "subcategory": "CallRail",
+    "url": "https://databox.com/dashboard-examples/callrail-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "CallRail Source & Keyword Performance",
+    "category": "Sales",
+    "subcategory": "CallRail",
+    "url": "https://databox.com/dashboard-examples/callrail-source-keyword-performance",
+    "metrics": []
+  },
+  {
+    "name": "Campaign Monitor Account Overview",
+    "category": "Marketing",
+    "subcategory": "Campaign Monitor",
+    "url": "https://databox.com/dashboard-examples/campaign-monitor-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "ChartMogul Account Overview",
+    "category": "SaaS",
+    "subcategory": "ChartMogul",
+    "url": "https://databox.com/dashboard-examples/chartmogul-account-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Financial Dashboard (ChartMogul + QuickBooks + HubSpot)",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/chartmogul-quickbooks-saas-leadership-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "ChartMogul Revenue and Customer Churn",
+    "category": "SaaS",
+    "subcategory": "ChartMogul",
+    "url": "https://databox.com/dashboard-examples/chartmogul-revenue-and-customer-churn-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Key Revenue Metrics - ChartMogul",
+    "category": "SaaS",
+    "subcategory": "ChartMogul",
+    "url": "https://databox.com/dashboard-examples/chartmogul-saas-key-revenue-metrics-for-leadership",
+    "metrics": []
+  },
+  {
+    "name": "SaaS MRR Growth - ChartMogul",
+    "category": "SaaS",
+    "subcategory": "ChartMogul",
+    "url": "https://databox.com/dashboard-examples/chartmogul-saas-mrr-drilldown-weekly-monitoring",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads: Competitive Health Template",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/competitive-health-template",
+    "metrics": []
+  },
+  {
+    "name": "Copper Overview Dashboard",
+    "category": "Sales",
+    "subcategory": "Copper",
+    "url": "https://databox.com/dashboard-examples/cooper-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Customer Success Dashboard",
+    "category": "Financial",
+    "subcategory": "Stripe",
+    "url": "https://databox.com/dashboard-examples/customer-success-overview",
+    "metrics": []
+  },
+  {
+    "name": "Drift Chat & Email Conversations",
+    "category": "Sales",
+    "subcategory": "Drift",
+    "url": "https://databox.com/dashboard-examples/drift-campaigns-conversations",
+    "metrics": []
+  },
+  {
+    "name": "Drift Contacts & Conversations",
+    "category": "Sales",
+    "subcategory": "Drift",
+    "url": "https://databox.com/dashboard-examples/drift-conversations-insights",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Ads Performance (Google Ads + Facebook Ads + Shopify)",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/e-commerce-ads-performance-google-ads-facebook-ads-shopify-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Audience & Customers Overview (Shopify + GA4)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/e-commerce-audience-customers-overview-shopify-ga4-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Customers Overview (WooCommerce + GA4)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/e-commerce-customers-overview-woocommerce-ga4",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Financial Dashboard (BigCommerce + QuickBooks)",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-bigcommerce-quickbooks-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Financial Dashboard (Shopify + QuickBooks)",
+    "category": "Ecommerce",
+    "subcategory": "Shopify",
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-shopify-quickbooks-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Financial Dashboard (Shopify + Xero)",
+    "category": "Ecommerce",
+    "subcategory": "Shopify",
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-shopify-xero-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Financial Dashboard (WooCommerce + QuickBooks)",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-woocommerce-quickbooks-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Financial Dashboard (WooCommerce + Xero)",
+    "category": "Financial",
+    "subcategory": "Xero",
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-woocommerce-xero-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Sales Performance - BigCommerce",
+    "category": "Ecommerce",
+    "subcategory": "Shopify",
+    "url": "https://databox.com/dashboard-examples/e-commerce-sales-performance-bigcommerce-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Sales Performance - Shopify",
+    "category": "Ecommerce",
+    "subcategory": "Shopify",
+    "url": "https://databox.com/dashboard-examples/e-commerce-sales-performance-shopify-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "E-commerce Sales Performance - WooCommerce",
+    "category": "Ecommerce",
+    "subcategory": "Shopify",
+    "url": "https://databox.com/dashboard-examples/e-commerce-sales-performance-woocommerce-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Eventbrite Event Analytics",
+    "category": "Sales",
+    "subcategory": "Eventbrite",
+    "url": "https://databox.com/dashboard-examples/eventbrite-event-analytics-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads Performance Overview",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/facebook-ads",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads Conversions Overview",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/facebook-ads-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads Campaign Drill-down",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/facebook-ads-campaign-analysis-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads, Google Ads Dashboard & GA4",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/facebook-ads-google-ads-ga4-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads & Google Ads Dashboard",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/facebook-ads-google-adwords-databoard",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads Purchase & Leads Breakdown",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/facebook-ads-purchase-leads-breakdown",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Page Insights",
+    "category": "Marketing",
+    "subcategory": "Facebook Pages",
+    "url": "https://databox.com/dashboard-examples/facebook-page-insights",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Pages & Facebook Ads: Engagement Summary",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/facebook-pages-facebook-ads-engagement-summary",
+    "metrics": []
+  },
+  {
+    "name": "Facebook & X (Twitter) Performance Overview",
+    "category": "Marketing",
+    "subcategory": "Facebook Pages",
+    "url": "https://databox.com/dashboard-examples/facebook-x-twitter-performance-overview",
+    "metrics": []
+  },
+  {
+    "name": "Facebook Ads Campaign for Ecommerce",
+    "category": "Marketing",
+    "subcategory": "Facebook Ads",
+    "url": "https://databox.com/dashboard-examples/fb-ad-campaign-ecommerce",
+    "metrics": []
+  },
+  {
+    "name": "Vimeo OTT Dashboard",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/free-vimeo-ott-dashboard-examples-and-templates",
+    "metrics": []
+  },
+  {
+    "name": "FreshBooks Cash Overview",
+    "category": "Financial",
+    "subcategory": "FreshBooks",
+    "url": "https://databox.com/dashboard-examples/freshbooks-cash-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Freshdesk Tickets Overview",
+    "category": "Customer Support",
+    "subcategory": "Freshdesk",
+    "url": "https://databox.com/dashboard-examples/freshdesk-tickets-overview-dashboard-template-2",
+    "metrics": []
+  },
+  {
+    "name": "GitHub Overview Dashboard",
+    "category": "Software Development",
+    "subcategory": "GitHub",
+    "url": "https://databox.com/dashboard-examples/github-overview",
+    "metrics": []
+  },
+  {
+    "name": "Google AdMob Performance Overview",
+    "category": "Marketing",
+    "subcategory": "Google AdMob",
+    "url": "https://databox.com/dashboard-examples/google-admob-performance-overview",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads Performance Overview",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/google-ads",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads & GA4 Performance Report",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-ads-ga4-performance-report",
+    "metrics": []
+  },
+  {
+    "name": "Google AdWords Monthly Performance",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/google-ads-monthly-performance",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads Performance Max Campaign Overview",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/google-ads-performance-max-campaign-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads (Performance Max) Overview",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/google-ads-performance-max-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google AdSense Account Overview",
+    "category": "Marketing",
+    "subcategory": "Google AdSense",
+    "url": "https://databox.com/dashboard-examples/google-adsense-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "Google Ads Campaign Performance",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/google-adwords-campaign-performance",
+    "metrics": []
+  },
+  {
+    "name": "Website Acquisition Overview",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-acquisition-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Analytics 4 Ecommerce Overview",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-e-commerce-overview",
+    "metrics": []
+  },
+  {
+    "name": "Website Engagement Overview",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-engagement-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Analytics 4 KPI Dashboard",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-kpi-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Website Monetisation Overview",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-monetisation-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Analytics 4 Website traffic",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-website-traffic-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Analytics 4 Acquisition Snapshot",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-analytics-acquisition-snapshot",
+    "metrics": []
+  },
+  {
+    "name": "Google Business Profile Performance",
+    "category": "Marketing",
+    "subcategory": "Google My Business",
+    "url": "https://databox.com/dashboard-examples/google-my-business-insights",
+    "metrics": []
+  },
+  {
+    "name": "Google Search Performance",
+    "category": "Marketing",
+    "subcategory": "Google Search Console",
+    "url": "https://databox.com/dashboard-examples/google-organic-search-performance",
+    "metrics": []
+  },
+  {
+    "name": "Google Organic SEO Dashboard",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/google-organic-seo-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Search Console Performance",
+    "category": "Marketing",
+    "subcategory": "Google Search Console",
+    "url": "https://databox.com/dashboard-examples/google-search-console-queries-page-overview",
+    "metrics": []
+  },
+  {
+    "name": "Harvest Time Project & Team Report",
+    "category": "Project Management",
+    "subcategory": "Harvest",
+    "url": "https://databox.com/dashboard-examples/harvest-time-report",
+    "metrics": []
+  },
+  {
+    "name": "HelpScout for Customer Support",
+    "category": "Customer Support",
+    "subcategory": "HelpScout",
+    "url": "https://databox.com/dashboard-examples/helpscout-customer-support-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "HelpScout Docs Report",
+    "category": "Customer Support",
+    "subcategory": "HelpScout Docs",
+    "url": "https://databox.com/dashboard-examples/helpscout-docs-report",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot (Blogging performance)",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-blogging-performance",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot CRM Deals KPIs",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-deals-performance",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot CRM Deals Performance",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-deals-performance-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot CRM Overview Performance",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-overview-performance-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot CRM - Sales Analytics Overview",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-sales-analytics-overview",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot CRM Sales Performance",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-sales-performance",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Email Campaigns",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-email-campaigns-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Full Funnel Analysis",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-full-funnel-analysis",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot + Google Ads Top of Funnel",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-google-ads-top-funnel-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot + Google Analytics 4: Website Performance",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/hubspot-google-analytics-4-website-performance-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Marketing Lead Source Dashboard",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-leads-source",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Marketing Performance",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Marketing + GA4 ATTRACT Performance",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing-ga4-attract-performance-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Marketing + Google Analytics: Traffic Generation",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing-google-analytics-traffic-generation",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Marketing: Lead Generation",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing-lead-generation",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Marketing Conversion Pipeline",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/hubspot-mktg-funnel-became-stage-metrics",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot CRM Sales Rep Activity",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/hubspot-sales-activity",
+    "metrics": []
+  },
+  {
+    "name": "HubSpot Service Tickets Overview",
+    "category": "Customer Support",
+    "subcategory": "HubSpot Service",
+    "url": "https://databox.com/dashboard-examples/hubspot-service-tickets-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Google Search Position Overview",
+    "category": "Marketing",
+    "subcategory": "Google Search Console",
+    "url": "https://databox.com/dashboard-examples/improve-google-search-position",
+    "metrics": []
+  },
+  {
+    "name": "Infusionsoft Orders & Product Overview",
+    "category": "Sales",
+    "subcategory": "Infusionsoft (Keap)",
+    "url": "https://databox.com/dashboard-examples/infusionsoft-orders-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Instagram Business Profile Overview",
+    "category": "Marketing",
+    "subcategory": "Instagram Business",
+    "url": "https://databox.com/dashboard-examples/instagram-business-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "Instagram Business Audience Overview",
+    "category": "Marketing",
+    "subcategory": "Instagram Business",
+    "url": "https://databox.com/dashboard-examples/instagram-business-audience-overview",
+    "metrics": []
+  },
+  {
+    "name": "Instagram Business Post Performance",
+    "category": "Marketing",
+    "subcategory": "Instagram Business",
+    "url": "https://databox.com/dashboard-examples/instagram-business-post-performance",
+    "metrics": []
+  },
+  {
+    "name": "Intercom Account Overview",
+    "category": "Customer Support",
+    "subcategory": "Intercom",
+    "url": "https://databox.com/dashboard-examples/intercom-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "Intercom Customer Support Performance",
+    "category": "Customer Support",
+    "subcategory": "Intercom",
+    "url": "https://databox.com/dashboard-examples/intercom-customer-support-overview",
+    "metrics": []
+  },
+  {
+    "name": "Jira Account Overview",
+    "category": "Project Management",
+    "subcategory": "Jira",
+    "url": "https://databox.com/dashboard-examples/jira-software-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Keyword & Views GA4 & GSC Dashboard",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/keyword-to-pageview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Klaviyo Email Performance",
+    "category": "Ecommerce",
+    "subcategory": "Klaviyo",
+    "url": "https://databox.com/dashboard-examples/klaviyo-email-performance",
+    "metrics": []
+  },
+  {
+    "name": "LinkedIn Ads Campaign Performance",
+    "category": "Marketing",
+    "subcategory": "LinkedIn Ads",
+    "url": "https://databox.com/dashboard-examples/linkedin-ads-campaign-performance",
+    "metrics": []
+  },
+  {
+    "name": "LinkedIn Ads Account Overview",
+    "category": "Marketing",
+    "subcategory": "LinkedIn Ads",
+    "url": "https://databox.com/dashboard-examples/linkedin-ads-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "LinkedIn Ads Performance Overview",
+    "category": "Marketing",
+    "subcategory": "LinkedIn Ads",
+    "url": "https://databox.com/dashboard-examples/linkedin-ads-performance-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "LinkedIn Page Demographics Overview",
+    "category": "Marketing",
+    "subcategory": "LinkedIn Pages",
+    "url": "https://databox.com/dashboard-examples/linkedin-demographics-overview",
+    "metrics": []
+  },
+  {
+    "name": "LinkedIn Company Pages Overview",
+    "category": "Marketing",
+    "subcategory": "LinkedIn Pages",
+    "url": "https://databox.com/dashboard-examples/linkedin-page-engagement",
+    "metrics": []
+  },
+  {
+    "name": "Mailchimp Campaign Performance",
+    "category": "Marketing",
+    "subcategory": "Mailchimp",
+    "url": "https://databox.com/dashboard-examples/mailchimp",
+    "metrics": []
+  },
+  {
+    "name": "Marketing Overview (HubSpot & Google Analytics 4)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/marketing-overview-hubspot-google-analytic-4",
+    "metrics": []
+  },
+  {
+    "name": "Marketing & Sales Deals Overview",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/marketing-sales-overview",
+    "metrics": []
+  },
+  {
+    "name": "Marketo Account Activity",
+    "category": "Marketing",
+    "subcategory": "Marketo",
+    "url": "https://databox.com/dashboard-examples/marketo-activity-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Marketo Email Marketing",
+    "category": "Marketing",
+    "subcategory": "Marketo",
+    "url": "https://databox.com/dashboard-examples/marketo-email-marketing-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Microsoft Advertising Overview",
+    "category": "Marketing",
+    "subcategory": "Microsoft Advertising",
+    "url": "https://databox.com/dashboard-examples/microsoft-advertising-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Mixpanel Events Dashboard",
+    "category": "SaaS",
+    "subcategory": "Mixpanel",
+    "url": "https://databox.com/dashboard-examples/mixpanel-event-tracking",
+    "metrics": []
+  },
+  {
+    "name": "Monthly Marketing Performance (HubSpot & GA4)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/monthly-marketing-performance-hubspot-ga4-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "MOZ Ranking Overview",
+    "category": "Marketing",
+    "subcategory": "Moz",
+    "url": "https://databox.com/dashboard-examples/moz-basics-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Outreach Email Delivery Overview",
+    "category": "Sales",
+    "subcategory": "Outreach",
+    "url": "https://databox.com/dashboard-examples/outreach-delivery-overview",
+    "metrics": []
+  },
+  {
+    "name": "Outreach Prospects Overview",
+    "category": "Sales",
+    "subcategory": "Outreach",
+    "url": "https://databox.com/dashboard-examples/outreach-prospect-overview",
+    "metrics": []
+  },
+  {
+    "name": "Salesforce Pardot Opportunities & Prospects",
+    "category": "Marketing",
+    "subcategory": "Salesforce Pardot",
+    "url": "https://databox.com/dashboard-examples/pardot-opportunities-prospects-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "PayPal Account Overview",
+    "category": "Financial",
+    "subcategory": "PayPal",
+    "url": "https://databox.com/dashboard-examples/paypal-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "Pipedrive CRM Account Overview",
+    "category": "Sales",
+    "subcategory": "Pipedrive",
+    "url": "https://databox.com/dashboard-examples/pipedrive-crm-account-overview-2",
+    "metrics": []
+  },
+  {
+    "name": "Pipedrive CRM Activities Effort",
+    "category": "Sales",
+    "subcategory": "Pipedrive",
+    "url": "https://databox.com/dashboard-examples/pipedrive-crm-activities-effort",
+    "metrics": []
+  },
+  {
+    "name": "Pipedrive CRM Deals Performance",
+    "category": "Sales",
+    "subcategory": "Pipedrive",
+    "url": "https://databox.com/dashboard-examples/pipedrive-crm-deals-performance",
+    "metrics": []
+  },
+  {
+    "name": "Pipeline Performance",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/pipeline-performance",
+    "metrics": []
+  },
+  {
+    "name": "Google Play Store Metrics",
+    "category": "Software Development",
+    "subcategory": "Google Play",
+    "url": "https://databox.com/dashboard-examples/play-store-metrics",
+    "metrics": []
+  },
+  {
+    "name": "PPC Performance Overview",
+    "category": "Marketing",
+    "subcategory": "Google Ads",
+    "url": "https://databox.com/dashboard-examples/ppc-performance-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Churn Overview - Profitwell",
+    "category": "SaaS",
+    "subcategory": "ProfitWell",
+    "url": "https://databox.com/dashboard-examples/profitwell-churn-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "ProfitWell Revenue and Customer Overview",
+    "category": "SaaS",
+    "subcategory": "ProfitWell",
+    "url": "https://databox.com/dashboard-examples/profitwell-revenue-trends-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "SaaS MRR Growth - Profitwell",
+    "category": "SaaS",
+    "subcategory": "ProfitWell",
+    "url": "https://databox.com/dashboard-examples/profitwell-saas-mrr-drilldown-for-weekly-monitoring",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Key Revenue Metrics - Profitwell",
+    "category": "SaaS",
+    "subcategory": "ProfitWell",
+    "url": "https://databox.com/dashboard-examples/profitwell-saas-revenue-breakdown-for-leadership",
+    "metrics": []
+  },
+  {
+    "name": "QuickBooks Balance Sheet Overview",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/quickbooks-balance-sheet-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "QuickBooks Cash Flow Overview",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/quickbooks-cash-flow-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "QuickBooks Financials Overview",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/quickbooks-financials-overview",
+    "metrics": []
+  },
+  {
+    "name": "QuickBooks + HubSpot CRM: Financial Performance",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/quickbooks-hubspot-crm-financial-performance",
+    "metrics": []
+  },
+  {
+    "name": "Quickbooks Income & Expenses Cash Overview",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/quickbooks-income-expenses-cash-overview",
+    "metrics": []
+  },
+  {
+    "name": "QuickBooks Profit & Loss (P&L)",
+    "category": "Financial",
+    "subcategory": "QuickBooks",
+    "url": "https://databox.com/dashboard-examples/quickbooks-profit-loss-pl",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Acquisition Funnel (GA4 + HubSpot + Profitwell)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/saas-acquisition-funnel-ga4-mixpanel-profitwell",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Acquisition Funnel (GA4 + HubSpot + Stripe)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/saas-acquisition-funnel-ga4-mixpanel-stripe",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Customer Acquisition (GA4 + ChartMogul)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/saas-customer-acquisition-ga4-chartmogul-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Financial Dashboard (Profitwell + QuickBooks + HubSpot)",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/saas-leadership-dashboard-profitwell-quickbooks",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Financial Dashboard (Stripe + QuickBooks + HubSpot)",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/saas-leadership-dashboard-stripe-quickbooks-hubspot",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Financial Dashboard (Stripe + Xero + HubSpot)",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/saas-leadership-dashboard-stripe-xero-hubspot-crm",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Marketing Dashboard (CMO)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/saas-marketing-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Sales Dashboard (CSO)",
+    "category": "Sales",
+    "subcategory": "HubSpot CRM",
+    "url": "https://databox.com/dashboard-examples/saas-sales-cso-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Semrush & GA4 Keyword Mission Control",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/semrush-ga4-keyword-mission-control",
+    "metrics": []
+  },
+  {
+    "name": "Semrush & GA4 (Keywords & Organic Search Traffic)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/semrush-ga4-keywords-organic-search-traffic-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Semrush & GA4 (Keywords & Organic Search Traffic) v2",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/semrush-ga4-keywords-organic-search-traffic-dashboard-template-2",
+    "metrics": []
+  },
+  {
+    "name": "Semrush SEO Keyword Performance",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/semrush-keyword-analytics-kpis-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Semrush Keywords & Audits",
+    "category": "Marketing",
+    "subcategory": "Semrush",
+    "url": "https://databox.com/dashboard-examples/semrush-keywords-audits",
+    "metrics": []
+  },
+  {
+    "name": "Semrush Position Tracking",
+    "category": "Marketing",
+    "subcategory": "Semrush",
+    "url": "https://databox.com/dashboard-examples/semrush-position-tracking",
+    "metrics": []
+  },
+  {
+    "name": "Semrush Site Audit",
+    "category": "Marketing",
+    "subcategory": "Semrush",
+    "url": "https://databox.com/dashboard-examples/semrush-site-audit",
+    "metrics": []
+  },
+  {
+    "name": "SendGrid Email Overview",
+    "category": "Marketing",
+    "subcategory": "SendGrid",
+    "url": "https://databox.com/dashboard-examples/sendgrid-global-stats",
+    "metrics": []
+  },
+  {
+    "name": "SharpSpring Sales Performance",
+    "category": "Marketing",
+    "subcategory": "SharpSpring",
+    "url": "https://databox.com/dashboard-examples/sharpspring-sales-performance",
+    "metrics": []
+  },
+  {
+    "name": "Shopify Sales Performance",
+    "category": "Ecommerce",
+    "subcategory": "Shopify",
+    "url": "https://databox.com/dashboard-examples/shopify",
+    "metrics": []
+  },
+  {
+    "name": "Shopify, Facebook & Google Analytics 4 Online Sales",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/shopify-facebook-google-analytics-4-online-sales-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Social Media (Awareness & Engagement)",
+    "category": "Marketing",
+    "subcategory": "HubSpot Marketing",
+    "url": "https://databox.com/dashboard-examples/social-media-awareness-engagement",
+    "metrics": []
+  },
+  {
+    "name": "Instagram Account Overview",
+    "category": "Marketing",
+    "subcategory": "Instagram Business",
+    "url": "https://databox.com/dashboard-examples/social-media-instagram-overview",
+    "metrics": []
+  },
+  {
+    "name": "Social Networks (Growth & Engagement)",
+    "category": "Marketing",
+    "subcategory": "Facebook Pages",
+    "url": "https://databox.com/dashboard-examples/social-networks-growth-engagement",
+    "metrics": []
+  },
+  {
+    "name": "StackAdapt Advertiser Overview",
+    "category": "Marketing",
+    "subcategory": "StackAdapt",
+    "url": "https://databox.com/dashboard-examples/stackadapt-advertiser-overview-template",
+    "metrics": []
+  },
+  {
+    "name": "StackAdapt Campaign Overview",
+    "category": "Marketing",
+    "subcategory": "StackAdapt",
+    "url": "https://databox.com/dashboard-examples/stackadapt-campaign-overview",
+    "metrics": []
+  },
+  {
+    "name": "Stripe MRR & Churn Overview",
+    "category": "Financial",
+    "subcategory": "Stripe",
+    "url": "https://databox.com/dashboard-examples/stripe-mrr-churn",
+    "metrics": []
+  },
+  {
+    "name": "Stripe MRR & Subscriptions Overview",
+    "category": "Financial",
+    "subcategory": "Stripe",
+    "url": "https://databox.com/dashboard-examples/stripe-mrr-subscription-overview",
+    "metrics": []
+  },
+  {
+    "name": "SaaS Key Revenue Metrics for Decision-makers - Stripe",
+    "category": "Financial",
+    "subcategory": "Stripe",
+    "url": "https://databox.com/dashboard-examples/stripe-saas-key-revenue-metrics-for-decision-makers",
+    "metrics": []
+  },
+  {
+    "name": "Stripe SaaS MRR Growth",
+    "category": "Financial",
+    "subcategory": "Stripe",
+    "url": "https://databox.com/dashboard-examples/stripe-saas-mrr-growth-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "SurveyMonkey (account overview)",
+    "category": "Marketing",
+    "subcategory": "SurveyMonkey",
+    "url": "https://databox.com/dashboard-examples/surveymonkey-account-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "TikTok Ads Account Overview",
+    "category": "Marketing",
+    "subcategory": "TikTok Ads",
+    "url": "https://databox.com/dashboard-examples/tiktok-ads-account-overview",
+    "metrics": []
+  },
+  {
+    "name": "TikTok Ads Engagement Overview",
+    "category": "Marketing",
+    "subcategory": "TikTok Ads",
+    "url": "https://databox.com/dashboard-examples/tiktok-ads-engagement-overview",
+    "metrics": []
+  },
+  {
+    "name": "AI (Gen Search) Traffic Overview",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/track-ai-search-engine-traffic-with-this-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "X (Twitter) Account Overview",
+    "category": "Marketing",
+    "subcategory": "X (Twitter)",
+    "url": "https://databox.com/dashboard-examples/twitter",
+    "metrics": []
+  },
+  {
+    "name": "X (Twitter) Ads Account Overview",
+    "category": "Marketing",
+    "subcategory": "X (Twitter) Ads",
+    "url": "https://databox.com/dashboard-examples/twitter-ads-account-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Value Journey Canvas (HubSpot Marketing, GA4)",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/value-journey-canvas-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Vimeo Views & Likes",
+    "category": "Marketing",
+    "subcategory": "Vimeo",
+    "url": "https://databox.com/dashboard-examples/vimeo-basics-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Website Awareness Overview",
+    "category": "Marketing",
+    "subcategory": "Google Analytics 4",
+    "url": "https://databox.com/dashboard-examples/website-awareness-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Wistia Performance Overview",
+    "category": "Marketing",
+    "subcategory": "Wistia",
+    "url": "https://databox.com/dashboard-examples/wistia-top-marketing-videos",
+    "metrics": []
+  },
+  {
+    "name": "WooCommerce Shop Overview",
+    "category": "Ecommerce",
+    "subcategory": "WooCommerce",
+    "url": "https://databox.com/dashboard-examples/woocommerce-shop-overview-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "Xero Account Balance Overview",
+    "category": "Financial",
+    "subcategory": "Xero",
+    "url": "https://databox.com/dashboard-examples/xero",
+    "metrics": []
+  },
+  {
+    "name": "Xero Balance Sheet Overview",
+    "category": "Financial",
+    "subcategory": "Xero",
+    "url": "https://databox.com/dashboard-examples/xero-balance-sheet-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Xero Cash Flow Overview",
+    "category": "Financial",
+    "subcategory": "Xero",
+    "url": "https://databox.com/dashboard-examples/xero-cash-flow-overview-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "Xero Financials Overview",
+    "category": "Financial",
+    "subcategory": "Xero",
+    "url": "https://databox.com/dashboard-examples/xero-financials-overview",
+    "metrics": []
+  },
+  {
+    "name": "Xero Profit & Loss (P&L)",
+    "category": "Financial",
+    "subcategory": "Xero",
+    "url": "https://databox.com/dashboard-examples/xero-profit-loss-pl-dashboard-template",
+    "metrics": []
+  },
+  {
+    "name": "YouTube Channel Performance",
+    "category": "Marketing",
+    "subcategory": "YouTube",
+    "url": "https://databox.com/dashboard-examples/youtube-channel-performance-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "YouTube Multiple Channels",
+    "category": "Marketing",
+    "subcategory": "YouTube",
+    "url": "https://databox.com/dashboard-examples/youtube-multiple-channels-dashboard",
+    "metrics": []
+  },
+  {
+    "name": "YouTube Video Watch Time Analysis",
+    "category": "Marketing",
+    "subcategory": "YouTube",
+    "url": "https://databox.com/dashboard-examples/youtube-watch-time-dashboard",
+    "metrics": []
+  }
+]

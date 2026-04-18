@@ -1,0 +1,912 @@
+[
+  {
+    "url": "https://databox.com/dashboard-examples/accuranker-domain-overview-dashboard",
+    "name": "AccuRanker Domain Overview",
+    "source": "accuranker-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/activecampaign-overview-dashboard",
+    "name": "ActiveCampaign Account Overview",
+    "source": "active-campaign-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-admob-performance-overview",
+    "name": "Google AdMob Performance Overview",
+    "source": "admob-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/adobe-analtyics-store-overview",
+    "name": "Adobe Analytics Overview Dashboard",
+    "source": "adobe-analytics-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-adsense-account-overview",
+    "name": "Google AdSense Account Overview",
+    "source": "adsense-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/ahrefs-seo-enterprise-overview-dashboard-template",
+    "name": "Ahrefs SEO Enterprise Overview",
+    "source": "ahrefs-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/appfigures-sales-performance-dashboard-template",
+    "name": "Appfigures Sales Performance",
+    "source": "appfigures-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/appfigures-subscriptions-overview-dashboard-template",
+    "name": "Appfigures Subscriptions Overview",
+    "source": "appfigures-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/appfigures-ad-campaign-performance-dashboard-template",
+    "name": "Appfigures Ad Campaign Performance",
+    "source": "appfigures-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/bitbucket-overview",
+    "name": "Bitbucket Overview Dashboard",
+    "source": "bitbucket-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/callrail-source-keyword-performance",
+    "name": "CallRail Source & Keyword Performance",
+    "source": "callrail-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/callrail-overview-dashboard",
+    "name": "CallRail Overview Dashboard",
+    "source": "callrail-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/campaign-monitor-account-overview",
+    "name": "Campaign Monitor Account Overview",
+    "source": "campaign-monitor-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/chartmogul-saas-key-revenue-metrics-for-leadership",
+    "name": "SaaS Key Revenue Metrics - ChartMogul",
+    "source": "chartmogul-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/chartmogul-revenue-and-customer-churn-dashboard-template",
+    "name": "ChartMogul Revenue and Customer Churn",
+    "source": "chartmogul-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/chartmogul-saas-mrr-drilldown-weekly-monitoring",
+    "name": "SaaS MRR Growth - ChartMogul",
+    "source": "chartmogul-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/chartmogul-account-overview-dashboard",
+    "name": "ChartMogul Account Overview",
+    "source": "chartmogul-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/cooper-overview-dashboard",
+    "name": "Copper Overview Dashboard",
+    "source": "copper-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/drift-campaigns-conversations",
+    "name": "Drift Chat & Email Conversations",
+    "source": "drift-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/drift-conversations-insights",
+    "name": "Drift Contacts & Conversations",
+    "source": "drift-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/eventbrite-event-analytics-dashboard",
+    "name": "Eventbrite Event Analytics",
+    "source": "eventbrite-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-ads-performance-google-ads-facebook-ads-shopify-dashboard-template",
+    "name": "E-commerce Ads Performance (Google Ads + Facebook Ads + Shopify)",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/bigcommerce-paid-ads-performance-google-ads-facebook-ads-dashboard-template",
+    "name": "BigCommerce Paid Ads Performance (Google Ads + Facebook Ads)",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-pages-facebook-ads-engagement-summary",
+    "name": "Facebook Pages & Facebook Ads: Engagement Summary",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-ads-campaign-analysis-dashboard",
+    "name": "Facebook Ads Campaign Drill-down",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/fb-ad-campaign-ecommerce",
+    "name": "Facebook Ads Campaign for Ecommerce",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-ads-google-adwords-databoard",
+    "name": "Facebook Ads & Google Ads Dashboard",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-ads-purchase-leads-breakdown",
+    "name": "Facebook Ads Purchase & Leads Breakdown",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-ads-account-overview",
+    "name": "Facebook Ads Conversions Overview",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-ads",
+    "name": "Facebook Ads Performance Overview",
+    "source": "facebook-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-x-twitter-performance-overview",
+    "name": "Facebook & X (Twitter) Performance Overview",
+    "source": "facebook-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/social-networks-growth-engagement",
+    "name": "Social Networks (Growth & Engagement)",
+    "source": "facebook-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-page-insights",
+    "name": "Facebook Page Insights",
+    "source": "facebook-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/freshbooks-cash-overview-dashboard",
+    "name": "FreshBooks Cash Overview",
+    "source": "freshbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/freshdesk-tickets-overview-dashboard-template-2",
+    "name": "Freshdesk Tickets Overview",
+    "source": "freshdesk-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/github-overview",
+    "name": "GitHub Overview Dashboard",
+    "source": "github-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/adwords-ppc-performance",
+    "name": "Google Ads PPC Performance",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-ads-performance-max-campaign-overview-dashboard-template",
+    "name": "Google Ads Performance Max Campaign Overview",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/ppc-performance-overview-dashboard",
+    "name": "PPC Performance Overview",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-ads-performance-max-overview-dashboard-template",
+    "name": "Google Ads (Performance Max) Overview",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-adwords-campaign-performance",
+    "name": "Google Ads Campaign Performance",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-ads",
+    "name": "Google Ads Performance Overview",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/competitive-health-template",
+    "name": "Google Ads: Competitive Health Template",
+    "source": "google-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/value-journey-canvas-dashboard",
+    "name": "Value Journey Canvas (HubSpot Marketing, GA4)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-marketing-dashboard",
+    "name": "SaaS Marketing Dashboard (CMO)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-acquisition-funnel-ga4-mixpanel-stripe",
+    "name": "SaaS Acquisition Funnel (GA4 + HubSpot + Stripe)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-acquisition-funnel-ga4-mixpanel-profitwell",
+    "name": "SaaS Acquisition Funnel (GA4 + HubSpot + Profitwell)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-ads-ga4-performance-report",
+    "name": "Google Ads & GA4 Performance Report",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-customer-acquisition-ga4-chartmogul-dashboard-template",
+    "name": "SaaS Customer Acquisition (GA4 + ChartMogul)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing-ga4-attract-performance-dashboard-template",
+    "name": "HubSpot Marketing + GA4 ATTRACT Performance",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing-google-analytics-traffic-generation",
+    "name": "HubSpot Marketing + Google Analytics: Traffic Generation",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-keyword-analytics-kpis-dashboard-template",
+    "name": "Semrush SEO Keyword Performance",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/best-website-leads-conversion-track-lead-sources-rates",
+    "name": "Website Leads Conversion Dashboard",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/website-awareness-overview-dashboard-template",
+    "name": "Website Awareness Overview",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/facebook-ads-google-ads-ga4-dashboard",
+    "name": "Facebook Ads, Google Ads Dashboard & GA4",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-ga4-keyword-mission-control",
+    "name": "Semrush & GA4 Keyword Mission Control",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/shopify-facebook-google-analytics-4-online-sales-dashboard-template",
+    "name": "Shopify, Facebook & Google Analytics 4 Online Sales",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/monthly-marketing-performance-hubspot-ga4-dashboard-template",
+    "name": "Monthly Marketing Performance (HubSpot & GA4)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/marketing-overview-hubspot-google-analytic-4",
+    "name": "Marketing Overview (HubSpot & Google Analytic 4)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-ga4-keywords-organic-search-traffic-dashboard-template",
+    "name": "Semrush & GA4 (Keywords & Organic Search Traffic)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-audience-customers-overview-shopify-ga4-dashboard-template",
+    "name": "E-commerce Audience & Customers Overview (Shopify + GA4)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-website-traffic-dashboard-template",
+    "name": "Google Analytics 4 Website traffic",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-customers-overview-woocommerce-ga4",
+    "name": "E-commerce Customers Overview (WooCommerce + GA4)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-kpi-dashboard",
+    "name": "Google Analytics 4 KPI Dashboard",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/keyword-to-pageview-dashboard-template",
+    "name": "Keyword & Views GA4 & GSC Dashboard",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/track-ai-search-engine-traffic-with-this-dashboard-template",
+    "name": "AI (Gen Search) Traffic Overview",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-monetisation-overview-dashboard-template",
+    "name": "Website Monetisation Overview",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-google-analytics-4-website-performance-dashboard-template",
+    "name": "HubSpot + Google Analytics 4: Website Performance",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-organic-seo-dashboard-template",
+    "name": "Google Organic SEO Dashboard",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-e-commerce-overview",
+    "name": "Google Analytics 4 Ecommerce Overview",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-engagement-overview-dashboard-template",
+    "name": "Website Engagement Overview",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-4-acquisition-overview-dashboard-template",
+    "name": "Website Acquisition Overview",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-ga4-keywords-organic-search-traffic-dashboard-template-2",
+    "name": "Semrush & GA4 (Keywords & Organic Search Traffic)",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-analytics-acquisition-snapshot",
+    "name": "Google Analytics 4 Acquisition Snapshot",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/free-vimeo-ott-dashboard-examples-and-templates",
+    "name": "free vimeo ott dashboard examples and templates",
+    "source": "google-analytics-4-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-my-business-insights",
+    "name": "Google Business Profile Performance",
+    "source": "google-my-business-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/play-store-metrics",
+    "name": "Google Play Store Metrics",
+    "source": "google-play-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-organic-search-performance",
+    "name": "Google Search Performance",
+    "source": "google-search-console-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/improve-google-search-position",
+    "name": "Google Search Position Overview",
+    "source": "google-search-console-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-search-console-queries-page-overview",
+    "name": "Google Search Console Performance",
+    "source": "google-search-console-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/harvest-time-report",
+    "name": "Harvest Time Project & Team Report",
+    "source": "harvest-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/helpscout-docs-report",
+    "name": "HelpScout Docs Report",
+    "source": "help-scout-docs-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/helpscout-customer-support-dashboard",
+    "name": "HelpScout for Customer Support",
+    "source": "helpscout-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-deals-performance",
+    "name": "HubSpot CRM Deals KPIs",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-leadership-dashboard-profitwell-quickbooks",
+    "name": "SaaS Financial Dashboard (Profitwell + QuickBooks + HubSpot)",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/chartmogul-quickbooks-saas-leadership-dashboard",
+    "name": "SaaS Financial Dashboard (ChartMogul + QuickBooks + HubSpot)",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-leadership-dashboard-stripe-quickbooks-hubspot",
+    "name": "SaaS Financial Dashboard (Stripe + QuickBooks + HubSpot)",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-sales-activity",
+    "name": "HubSpot CRM Sales Rep Activity",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-deals-performance-dashboard-template",
+    "name": "HubSpot CRM Deals Performance",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-leadership-dashboard-stripe-xero-hubspot-crm",
+    "name": "SaaS Financial Dashboard (Stripe + Xero + HubSpot)",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/quickbooks-hubspot-crm-financial-performance",
+    "name": "QuickBooks + HubSpot CRM: Financial Performance",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/saas-sales-cso-dashboard",
+    "name": "SaaS Sales Dashboard (CSO)",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-overview-performance-dashboard-template",
+    "name": "HubSpot CRM Overview Performance",
+    "source": "hubspot-crm-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-blogging-performance",
+    "name": "HubSpot (Blogging performance)",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/pipeline-performance",
+    "name": "Pipeline Performance",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/marketing-sales-overview",
+    "name": "Marketing & Sales Deals Overview",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/google-ads-monthly-performance",
+    "name": "Google AdWords Monthly Performance",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing-lead-generation",
+    "name": "HubSpot Marketing: Lead Generation",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-leads-source",
+    "name": "HubSpot Marketing Lead Source Dashboard",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-sales-performance",
+    "name": "HubSpot CRM Sales Performance",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-mktg-funnel-became-stage-metrics",
+    "name": "HubSpot Marketing Conversion Pipeline",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/blog-performance-tracking-dashboard",
+    "name": "HubSpot Blog Performance Tracking",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-google-ads-top-funnel-dashboard",
+    "name": "HubSpot + Google Ads Top of Funnel",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-full-funnel-analysis",
+    "name": "HubSpot Full Funnel Analysis",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-crm-sales-analytics-overview",
+    "name": "HubSpot CRM - Sales Analytics Overview",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-marketing",
+    "name": "HubSpot Marketing Performance",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/social-media-awareness-engagement",
+    "name": "Social Media (Awareness & Engagement)",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-email-campaigns-dashboard",
+    "name": "HubSpot Email Campaigns",
+    "source": "hubspot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/hubspot-service-tickets-overview-dashboard-template",
+    "name": "HubSpot Service Tickets Overview",
+    "source": "hubspot-service-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/infusionsoft-orders-overview-dashboard-template",
+    "name": "Infusionsoft Orders & Product Overview",
+    "source": "infusionsoft-by-keap-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/instagram-business-audience-overview",
+    "name": "Instagram Business Audience Overview",
+    "source": "instagram-business-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/social-media-instagram-overview",
+    "name": "Instagram Account Overview",
+    "source": "instagram-business-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/instagram-business-account-overview",
+    "name": "Instagram Business Profile Overview",
+    "source": "instagram-business-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/instagram-business-post-performance",
+    "name": "Instagram Business Post Performance",
+    "source": "instagram-business-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/intercom-account-overview",
+    "name": "Intercom Account Overview",
+    "source": "intercom-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/intercom-customer-support-overview",
+    "name": "Intercom Customer Support Performance",
+    "source": "intercom-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/jira-software-dashboard",
+    "name": "Jira Account Overview",
+    "source": "jira-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/klaviyo-email-performance",
+    "name": "Klaviyo Email Performance",
+    "source": "klaviyo-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/linkedin-ads-performance-overview-dashboard-template",
+    "name": "LinkedIn Ads Performance Overview",
+    "source": "linkedin-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/linkedin-ads-campaign-performance",
+    "name": "LinkedIn Ads Campaign Performance",
+    "source": "linkedin-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/linkedin-ads-overview-dashboard",
+    "name": "LinkedIn Ads Account Overview",
+    "source": "linkedin-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/linkedin-page-engagement",
+    "name": "LinkedIn Company Pages Overview",
+    "source": "linkedin-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/linkedin-demographics-overview",
+    "name": "LinkedIn Page Demographics Overview",
+    "source": "linkedin-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/mailchimp",
+    "name": "Mailchimp Campaign Performance",
+    "source": "mailchimp-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/marketo-email-marketing-dashboard",
+    "name": "Marketo Email Marketing",
+    "source": "marketo-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/marketo-activity-dashboard",
+    "name": "Marketo Account Activity",
+    "source": "marketo-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/microsoft-advertising-overview-dashboard",
+    "name": "Microsoft Advertising Overview",
+    "source": "microsoft-advertising-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/mixpanel-event-tracking",
+    "name": "Mixpanel Events Dashboard",
+    "source": "mixpanel-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/moz-basics-dashboard",
+    "name": "MOZ Ranking Overview",
+    "source": "moz-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/outreach-delivery-overview",
+    "name": "Outreach Email Delivery Overview",
+    "source": "outreach-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/outreach-prospect-overview",
+    "name": "Outreach Prospects Overview",
+    "source": "outreach-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/pardot-opportunities-prospects-overview-dashboard-template",
+    "name": "Salesforce Pardot Opportunities & Prospects",
+    "source": "pardot-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/paypal-account-overview",
+    "name": "PayPal Account Overview",
+    "source": "paypal-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/pipedrive-crm-activities-effort",
+    "name": "Pipedrive CRM Activities Effort",
+    "source": "pipedrive-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/pipedrive-crm-account-overview-2",
+    "name": "Pipedrive CRM Account overview",
+    "source": "pipedrive-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/pipedrive-crm-deals-performance",
+    "name": "Pipedrive CRM Deals Performance",
+    "source": "pipedrive-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/profitwell-saas-revenue-breakdown-for-leadership",
+    "name": "SaaS Key Revenue Metrics - Profitwell",
+    "source": "profitwell-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/profitwell-saas-mrr-drilldown-for-weekly-monitoring",
+    "name": "SaaS MRR Growth - Profitwell",
+    "source": "profitwell-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/profitwell-revenue-trends-dashboard",
+    "name": "ProfitWell Revenue and Customer Overview",
+    "source": "profitwell-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/profitwell-churn-overview-dashboard",
+    "name": "SaaS Churn Overview - Profitwell",
+    "source": "profitwell-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-bigcommerce-quickbooks-dashboard-template",
+    "name": "E-commerce Financial Dashboard (BigCommerce + QuickBooks)",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-woocommerce-quickbooks-dashboard-template",
+    "name": "E-commerce Financial Dashboard (WooCommerce + QuickBooks)",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/quickbooks-balance-sheet-overview-dashboard-template",
+    "name": "QuickBooks Balance Sheet Overview",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/quickbooks-profit-loss-pl",
+    "name": "QuickBooks Profit & Loss (P&L)",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/quickbooks-cash-flow-overview-dashboard-template",
+    "name": "QuickBooks Cash Flow Overview",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/quickbooks-financials-overview",
+    "name": "QuickBooks Financials Overview",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/quickbooks-income-expenses-cash-overview",
+    "name": "Quickbooks Income & Expenses Cash Overview",
+    "source": "quickbooks-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-site-audit",
+    "name": "Semrush Site Audit",
+    "source": "semrush-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-keywords-audits",
+    "name": "Semrush Keywords & Audits",
+    "source": "semrush-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/semrush-position-tracking",
+    "name": "Semrush Position Tracking",
+    "source": "semrush-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/sendgrid-global-stats",
+    "name": "SendGrid Email Overview",
+    "source": "sendgrid-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/sharpspring-sales-performance",
+    "name": "SharpSpring Sales Performance",
+    "source": "sharpspring-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-sales-performance-bigcommerce-dashboard-template",
+    "name": "E-commerce Sales Performance - BigCommerce",
+    "source": "shopify-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-shopify-xero-dashboard-template",
+    "name": "E-commerce Financial Dashboard (Shopify + Xero)",
+    "source": "shopify-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-shopify-quickbooks-dashboard-template",
+    "name": "E-commerce Financial Dashboard (Shopify + QuickBooks)",
+    "source": "shopify-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-sales-performance-woocommerce-dashboard-template",
+    "name": "E-commerce Sales Performance - WooCommerce",
+    "source": "shopify-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-sales-performance-shopify-dashboard-template",
+    "name": "E-commerce Sales Performance - Shopify",
+    "source": "shopify-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/shopify",
+    "name": "Shopify Sales Performance",
+    "source": "shopify-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/stackadapt-advertiser-overview-template",
+    "name": "StackAdapt Advertiser Overview",
+    "source": "stackadapt-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/stackadapt-campaign-overview",
+    "name": "StackAdapt Campaign Overview",
+    "source": "stackadapt-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/stripe-mrr-churn",
+    "name": "Stripe MRR & Churn Overview",
+    "source": "stripe-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/customer-success-overview",
+    "name": "Customer Success Dashboard",
+    "source": "stripe-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/stripe-saas-key-revenue-metrics-for-decision-makers",
+    "name": "SaaS Key Revenue Metrics for Decision-makers - Stripe",
+    "source": "stripe-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/stripe-saas-mrr-growth-dashboard-template",
+    "name": "Stripe SaaS MRR Growth",
+    "source": "stripe-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/stripe-mrr-subscription-overview",
+    "name": "Stripe MRR & Subscriptions Overview",
+    "source": "stripe-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/surveymonkey-account-overview-dashboard-template",
+    "name": "SurveyMonkey (account overview)",
+    "source": "surveymonkey-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/tiktok-ads-engagement-overview",
+    "name": "TikTok Ads Engagement Overview",
+    "source": "tiktok-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/tiktok-ads-account-overview",
+    "name": "TikTok Ads Account Overview",
+    "source": "tiktok-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/twitter-ads-account-overview-dashboard",
+    "name": "X (Twitter) Ads Account Overview",
+    "source": "twitter-ads-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/twitter",
+    "name": "X (Twitter) Account Overview",
+    "source": "twitter-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/vimeo-basics-dashboard",
+    "name": "Vimeo Views & Likes",
+    "source": "vimeo-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/wistia-top-marketing-videos",
+    "name": "Wistia Performance Overview",
+    "source": "wistia-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/woocommerce-shop-overview-dashboard",
+    "name": "WooCommerce Shop Overview",
+    "source": "woocommerce-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/e-commerce-financial-dashboard-woocommerce-xero-dashboard-template",
+    "name": "E-commerce Financial Dashboard (WooCommerce + Xero)",
+    "source": "xero-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/xero-balance-sheet-overview-dashboard-template",
+    "name": "Xero Balance Sheet Overview",
+    "source": "xero-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/xero-profit-loss-pl-dashboard-template",
+    "name": "Xero Profit & Loss (P&L)",
+    "source": "xero-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/xero",
+    "name": "Xero Account Balance Overview",
+    "source": "xero-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/xero-cash-flow-overview-dashboard-template",
+    "name": "Xero Cash Flow Overview",
+    "source": "xero-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/xero-financials-overview",
+    "name": "Xero Financials Overview",
+    "source": "xero-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/youtube-watch-time-dashboard",
+    "name": "YouTube Video Watch Time Analysis",
+    "source": "youtube-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/youtube-channel-performance-dashboard",
+    "name": "YouTube Channel Performance",
+    "source": "youtube-dashboards"
+  },
+  {
+    "url": "https://databox.com/dashboard-examples/youtube-multiple-channels-dashboard",
+    "name": "YouTube Multiple Channels",
+    "source": "youtube-dashboards"
+  }
+]

@@ -44,6 +44,16 @@ echarts-templates/
 ├── metrics/             # Metric catalog and mappings
 │   ├── master_metrics.json              # 226 normalized business metrics
 │   └── metric_to_template_mapping.json  # Which templates fit which metrics
+├── databox_raw/         # 182 scraped Databox dashboard templates
+│   ├── databox_templates.json           # Template names, categories, URLs
+│   └── databox_templates_with_metrics.json  # Full templates with extracted metrics
+├── scrape_output/       # Raw scrape artifacts
+│   ├── collected_urls.json              # All discovered integration page URLs
+│   ├── databox_scraped_templates.json   # Browser-scraped template data
+│   ├── databox_templates.json           # Structured template list
+│   ├── databox_templates_with_metrics.json  # Templates with metrics populated
+│   ├── master_metrics.json              # Pre-dedup metric extraction
+│   └── scrape_script.js                 # Scraping script used for extraction
 ├── utils/               # TypeScript utilities
 │   ├── template_matcher.ts    # Score templates against a data profile
 │   ├── data_transformer.ts    # Transform query rows per template instructions
@@ -209,6 +219,23 @@ All templates reference CSS custom properties — define them in your app's CSS:
   "dashboardPosition": "hero"
 }
 ```
+
+## Data Sources
+
+The template catalog was derived from scraping **182 unique dashboard templates** across [Databox's public catalog](https://databox.com/dashboard-examples), covering 8 categories:
+
+| Category | Templates |
+|---|---|
+| Marketing | 109 |
+| Sales | 22 |
+| Financial | 20 |
+| SaaS | 9 |
+| Ecommerce | 8 |
+| Software Development | 6 |
+| Customer Support | 6 |
+| Project Management | 2 |
+
+Raw scrape data is preserved in `databox_raw/` and `scrape_output/` for reproducibility and for indexing additional template sources in the future.
 
 ## License
 

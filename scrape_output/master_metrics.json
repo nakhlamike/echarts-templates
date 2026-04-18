@@ -1,0 +1,3599 @@
+[
+  {
+    "id": "accounts_payable",
+    "name": "Accounts Payable",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "accounts_receivable",
+    "name": "Accounts Receivable",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "active_customers",
+    "name": "Active Customers",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "active_devices",
+    "name": "Active Devices",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "active_profiles",
+    "name": "Active Profiles",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "active_subscriptions",
+    "name": "Active Subscriptions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Financial",
+      "SaaS",
+      "Software Development"
+    ]
+  },
+  {
+    "id": "active_surveys",
+    "name": "Active Surveys",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "active_users",
+    "name": "Active Users",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "activities_completed",
+    "name": "Activities Completed",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "ad_impressions",
+    "name": "Ad Impressions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "ad_requests",
+    "name": "Ad Requests",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "ad_revenue",
+    "name": "Ad Revenue",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "amount_spent",
+    "name": "Amount Spent",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "arpa",
+    "name": "ARPA",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "arpu",
+    "name": "ARPU",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "arr",
+    "name": "ARR",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "article_views",
+    "name": "Article Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "attendees",
+    "name": "Attendees",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "automations_active",
+    "name": "Automations Active",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "average_ctr",
+    "name": "Average CTR",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "average_order_value",
+    "name": "Average Order Value",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "average_position",
+    "name": "Average Position",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "average_rank",
+    "name": "Average Rank",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "average_time_to_close",
+    "name": "Average Time to Close",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "average_time_to_complete",
+    "name": "Average Time to Complete",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "avg_call_duration",
+    "name": "Avg Call Duration",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "avg_resolution_time",
+    "name": "Avg Resolution Time",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "avg_session_duration",
+    "name": "Avg Session Duration",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "avg_view_duration",
+    "name": "Avg View Duration",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "backlinks",
+    "name": "Backlinks",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "billable_amount",
+    "name": "Billable Amount",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "billable_hours",
+    "name": "Billable Hours",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "blog_views",
+    "name": "Blog Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "bounce_rate",
+    "name": "Bounce Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "bounces",
+    "name": "Bounces",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "calls_by_source",
+    "name": "Calls by Source",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "donut",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "cash_balance",
+    "name": "Cash Balance",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "churn_rate",
+    "name": "Churn Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Financial",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "click_rate",
+    "name": "Click Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Marketing"
+    ]
+  },
+  {
+    "id": "clicks",
+    "name": "Clicks",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "closed_conversations",
+    "name": "Closed Conversations",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "comments",
+    "name": "Comments",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "commits",
+    "name": "Commits",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "completion_rate",
+    "name": "Completion Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "contacts_captured",
+    "name": "Contacts Captured",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "contacts_created",
+    "name": "Contacts Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "conversations_started",
+    "name": "Conversations Started",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "conversion_rate",
+    "name": "Conversion Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "funnel",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Marketing",
+      "SaaS",
+      "Sales"
+    ]
+  },
+  {
+    "id": "conversions",
+    "name": "Conversions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "cost",
+    "name": "Cost",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "cost_per_conversion",
+    "name": "Cost per Conversion",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "cost_per_engagement",
+    "name": "Cost per Engagement",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "coupon_usage",
+    "name": "Coupon Usage",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "cpa",
+    "name": "CPA",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "cpc",
+    "name": "CPC",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "cpm",
+    "name": "CPM",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "crash_rate",
+    "name": "Crash Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "csat_score",
+    "name": "CSAT Score",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "ctr",
+    "name": "CTR",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "customer_actions",
+    "name": "Customer Actions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "customer_churn_rate",
+    "name": "Customer Churn Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "customer_satisfaction",
+    "name": "Customer Satisfaction",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "deal_amount",
+    "name": "Deal Amount",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "deals_created",
+    "name": "Deals Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "deals_won",
+    "name": "Deals Won",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "direction_requests",
+    "name": "Direction Requests",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "domain_authority",
+    "name": "Domain Authority",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "domain_authority_score",
+    "name": "Domain Authority Score",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "domain_rating",
+    "name": "Domain Rating",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "downloads",
+    "name": "Downloads",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "ecpm",
+    "name": "eCPM",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "email_click_rate",
+    "name": "Email Click Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "email_open_rate",
+    "name": "Email Open Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "emails_delivered",
+    "name": "Emails Delivered",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "emails_sent",
+    "name": "Emails Sent",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "engagement_rate",
+    "name": "Engagement Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "engagements",
+    "name": "Engagements",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "estimated_earnings",
+    "name": "Estimated Earnings",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "estimated_revenue",
+    "name": "Estimated Revenue",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "events_tracked",
+    "name": "Events Tracked",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "expenses",
+    "name": "Expenses",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "failed_searches",
+    "name": "Failed Searches",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "fees",
+    "name": "Fees",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "finishes",
+    "name": "Finishes",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "first_response_time",
+    "name": "First Response Time",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "first_time_callers",
+    "name": "First-time Callers",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "followers",
+    "name": "Followers",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric",
+      "line"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "form_submissions",
+    "name": "Form Submissions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "gross_sales",
+    "name": "Gross Sales",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "gross_volume",
+    "name": "Gross Volume",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "happiness_score",
+    "name": "Happiness Score",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "hours_tracked",
+    "name": "Hours Tracked",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "hours_watched",
+    "name": "Hours Watched",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "impressions",
+    "name": "Impressions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "installs",
+    "name": "Installs",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "issues_closed",
+    "name": "Issues Closed",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "issues_created",
+    "name": "Issues Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "issues_opened",
+    "name": "Issues Opened",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "issues_resolved",
+    "name": "Issues Resolved",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "keywords_in_top_10",
+    "name": "Keywords in Top 10",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "keywords_in_top_3",
+    "name": "Keywords in Top 3",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "keywords_tracked",
+    "name": "Keywords Tracked",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "landing_page_conversions",
+    "name": "Landing Page Conversions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "landing_page_submissions",
+    "name": "Landing Page Submissions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "landing_page_views",
+    "name": "Landing Page Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "leads",
+    "name": "Leads",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "leads_created",
+    "name": "Leads Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "leads_generated",
+    "name": "Leads Generated",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "likes",
+    "name": "Likes",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "linking_domains",
+    "name": "Linking Domains",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "ltv",
+    "name": "LTV",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "map_views",
+    "name": "Map Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "marketing_qualified_leads",
+    "name": "Marketing Qualified Leads",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "median_response_time",
+    "name": "Median Response Time",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "meetings_booked",
+    "name": "Meetings Booked",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "missed_calls",
+    "name": "Missed Calls",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "mrr",
+    "name": "MRR",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "net_income",
+    "name": "Net Income",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "net_mrr_movements",
+    "name": "Net MRR Movements",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "net_profit",
+    "name": "Net Profit",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "net_revenue",
+    "name": "Net Revenue",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "new_conversations",
+    "name": "New Conversations",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "new_customers",
+    "name": "New Customers",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "new_mrr",
+    "name": "New MRR",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "new_users",
+    "name": "New Users",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "online_store_sessions",
+    "name": "Online Store Sessions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "open_conversations",
+    "name": "Open Conversations",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "open_issues",
+    "name": "Open Issues",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "open_pull_requests",
+    "name": "Open Pull Requests",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "open_rate",
+    "name": "Open Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Marketing"
+    ]
+  },
+  {
+    "id": "opportunities_created",
+    "name": "Opportunities Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "orders",
+    "name": "Orders",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "organic_keywords",
+    "name": "Organic Keywords",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "organic_traffic",
+    "name": "Organic Traffic",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "outstanding_invoices",
+    "name": "Outstanding Invoices",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "page_authority",
+    "name": "Page Authority",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "page_likes",
+    "name": "Page Likes",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "page_rpm",
+    "name": "Page RPM",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "page_views",
+    "name": "Page Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "payments_collected",
+    "name": "Payments Collected",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "phone_calls",
+    "name": "Phone Calls",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "pipeline_value",
+    "name": "Pipeline Value",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing",
+      "Sales"
+    ]
+  },
+  {
+    "id": "pipelines_passed",
+    "name": "Pipelines Passed",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "placed_orders",
+    "name": "Placed Orders",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "play_rate",
+    "name": "Play Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "plays",
+    "name": "Plays",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "position_changes",
+    "name": "Position Changes",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "post_engagement",
+    "name": "Post Engagement",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "post_engagement_rate",
+    "name": "Post Engagement Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "post_impressions",
+    "name": "Post Impressions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "post_reach",
+    "name": "Post Reach",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "products_sold",
+    "name": "Products Sold",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Sales"
+    ]
+  },
+  {
+    "id": "profile_views",
+    "name": "Profile Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "profile_visits",
+    "name": "Profile Visits",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "profit",
+    "name": "Profit",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "program_members",
+    "name": "Program Members",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "projects_active",
+    "name": "Projects Active",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "prospects_contacted",
+    "name": "Prospects Contacted",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "prospects_created",
+    "name": "Prospects Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "pull_requests_created",
+    "name": "Pull Requests Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "pull_requests_merged",
+    "name": "Pull Requests Merged",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "pull_requests_opened",
+    "name": "Pull Requests Opened",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "ranking_keywords",
+    "name": "Ranking Keywords",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "ratings",
+    "name": "Ratings",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "reach",
+    "name": "Reach",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "referring_domains",
+    "name": "Referring Domains",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "refunds",
+    "name": "Refunds",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Financial"
+    ]
+  },
+  {
+    "id": "replies_sent",
+    "name": "Replies Sent",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "reply_rate",
+    "name": "Reply Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "resolution_time",
+    "name": "Resolution Time",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "resolved_conversations",
+    "name": "Resolved Conversations",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "response_rate",
+    "name": "Response Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "response_time",
+    "name": "Response Time",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "responses_collected",
+    "name": "Responses Collected",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "retention_rate",
+    "name": "Retention Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "area",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "returning_customer_rate",
+    "name": "Returning Customer Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "retweets",
+    "name": "Retweets",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "revenue",
+    "name": "Revenue",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Financial",
+      "Marketing",
+      "Sales",
+      "Software Development"
+    ]
+  },
+  {
+    "id": "revenue_churn",
+    "name": "Revenue Churn",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "revenue_from_email",
+    "name": "Revenue from Email",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "revenue_won",
+    "name": "Revenue Won",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "roas",
+    "name": "ROAS",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "sales_cycle_length",
+    "name": "Sales Cycle Length",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "search_views",
+    "name": "Search Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "search_volume",
+    "name": "Search Volume",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "sequences_active",
+    "name": "Sequences Active",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "sessions",
+    "name": "Sessions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "share_of_voice",
+    "name": "Share of Voice",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "site_health_score",
+    "name": "Site Health Score",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "spam_reports",
+    "name": "Spam Reports",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "spam_score",
+    "name": "Spam Score",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "spend",
+    "name": "Spend",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "sprint_velocity",
+    "name": "Sprint Velocity",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "subscribers",
+    "name": "Subscribers",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "subscriptions_active",
+    "name": "Subscriptions Active",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "successful_payments",
+    "name": "Successful Payments",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "team_utilization",
+    "name": "Team Utilization",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Project Management"
+    ]
+  },
+  {
+    "id": "tickets_by_pipeline",
+    "name": "Tickets by Pipeline",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "donut",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "tickets_closed",
+    "name": "Tickets Closed",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "tickets_created",
+    "name": "Tickets Created",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "tickets_resolved",
+    "name": "Tickets Resolved",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "tickets_sold",
+    "name": "Tickets Sold",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "top_articles",
+    "name": "Top Articles",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "table",
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "top_events",
+    "name": "Top Events",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "table",
+      "metric"
+    ],
+    "categories": [
+      "SaaS"
+    ]
+  },
+  {
+    "id": "top_queries",
+    "name": "Top Queries",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "table",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "total_calls",
+    "name": "Total Calls",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "total_clicks",
+    "name": "Total Clicks",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "total_impressions",
+    "name": "Total Impressions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "total_sales",
+    "name": "Total Sales",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce"
+    ]
+  },
+  {
+    "id": "traffic_value",
+    "name": "Traffic Value",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": true,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "transactions",
+    "name": "Transactions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Financial"
+    ]
+  },
+  {
+    "id": "tweet_impressions",
+    "name": "Tweet Impressions",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "uninstalls",
+    "name": "Uninstalls",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Software Development"
+    ]
+  },
+  {
+    "id": "unique_visitors",
+    "name": "Unique Visitors",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "unresolved_tickets",
+    "name": "Unresolved Tickets",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": false,
+    "commonChartTypes": [
+      "metric"
+    ],
+    "categories": [
+      "Customer Support"
+    ]
+  },
+  {
+    "id": "unsubscribe_rate",
+    "name": "Unsubscribe Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "unsubscribes",
+    "name": "Unsubscribes",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Ecommerce",
+      "Marketing"
+    ]
+  },
+  {
+    "id": "users",
+    "name": "Users",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "video_views",
+    "name": "Video Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "views",
+    "name": "Views",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "visitors",
+    "name": "Visitors",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "visits",
+    "name": "Visits",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "watch_time_hours",
+    "name": "Watch Time (hours)",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "website_clicks",
+    "name": "Website Clicks",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "bar",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "website_visits",
+    "name": "Website Visits",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": false,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "line",
+      "metric"
+    ],
+    "categories": [
+      "Marketing"
+    ]
+  },
+  {
+    "id": "win_rate",
+    "name": "Win Rate",
+    "aliases": [],
+    "dataType": "quantitative",
+    "isCurrency": false,
+    "isPercentage": true,
+    "isTimeSeries": true,
+    "commonChartTypes": [
+      "gauge",
+      "metric"
+    ],
+    "categories": [
+      "Sales"
+    ]
+  }
+]
